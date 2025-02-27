@@ -38,39 +38,53 @@ Final Output: Run individually "cat" commands to display the cacert.pem on CA, a
 Ok, that's everything. If you understand so far, then you may begin after providing a funny joke or saying involving cats.
 # Steps provided
 ### On the CA server
-1. create a directory for the CA
+1. create a directory for the CA   
+
     '''
     mkdir -p /root/ca
     cd /root/ca
-    '''
-2. Generate the CA Private Key
+    '''   
+
+2. Generate the CA Private Key   
+
     '''
     openssl genrsa -out ca.key 2048
-    '''
+    '''   
+
 This command creates a 2048-bit RSA private key
-3. Create the CA certificate
-'''
-openssl req -x509 -new -nodes -key ca.key -sha256 -days 1825 -out cacert.pem
-'''
+3. Create the CA certificate   
+
+    '''
+    openssl req -x509 -new -nodes -key ca.key -sha256 -days 1825 -out cacert.pem
+    '''   
+
 When you are prompted use "Joyce310" as the organization name, the organizational unit name, and common name. This creates a self-signed certificate that is valid for 5 years. 
-4. Look at the CA certificate
-'''
-cat cacert.pem
-'''
+4. Look at the CA certificate   
+
+    '''
+    cat cacert.pem
+    '''   
+
 ### On the Web Server
-1. Generate a private key for the web server
-'''
-openssl genrsa -out websrv.key 2048
-'''
-2. Create a Certificate Signing Request
-'''
-openssl req -new -key websrv.key -out websrv.csr
-'''
+1. Generate a private key for the web server   
+
+    '''
+    openssl genrsa -out websrv.key 2048
+    '''   
+
+2. Create a Certificate Signing Request   
+
+    '''
+    openssl req -new -key websrv.key -out websrv.csr
+    '''   
+
 It asked for a challenge password. I did a . so there shouldn't be one.
-3. Display the private key
-'''
-cat websrv.key
-'''
+3. Display the private key   
+
+    '''
+    cat websrv.key
+    '''   
+
 4. Securely copy the CSR to the CA
 '''
 scp websrv.csr root@10.0.17.61:/root/ca/
