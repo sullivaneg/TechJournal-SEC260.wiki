@@ -4,3 +4,4 @@ Welcome to Emma's SEC260 wiki!
 
 # Main Concepts
 * Rocky Linux 8.6 Web Servers
+* Using AI as a tool
