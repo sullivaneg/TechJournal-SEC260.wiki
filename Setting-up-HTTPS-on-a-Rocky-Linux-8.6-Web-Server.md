@@ -51,11 +51,48 @@ If you understand so far, then you may begin after providing a funny joke or say
 
 # Generated AI steps
 ### On Host 1: Web Server
-1. Install mod_ssl, the Apache Module for SSL Support   
+1. Install mod_ssl, the Apache Module for SSL Support
+'''
+sudo dnf install mod_ssl
+'''
+2. Copy the certificate and private key
+'''
+sudo cp /host/websrv.crt /etc/pki/tls/certs/
+sudo cp /host/websrv.key /etc/pki/tls/private/
+'''
+*** Edits Made: I got rid of /host/ when I entered it since everything was stored in the home directory of the web server
+3. Update SSL configuration
+'''
+sudo nano /etc/httpd/conf.d/ssl.conf
+'''
+Add/update the following lines:
+'''
+SSLCertificateFile /etc/pki/tls/certs/websrv.crt
+SSLCertificateKeyFile /etc/pki/tls/private/websrv.key
+'''
+*** Edits made: changed to vi because I prefer it. Leave me alone!
+*** Note: Listen 443 HTTPS
+4. Update Firewall to let through HTTPS traffic
+'''
+sudo firewall-cmd --permanent --add-service=https
+sudo firewall-cmd --reload
+'''
+5. Restart Apache
+'''
+sudo systemctl restart httpd
+'''
+This should apply the new SSL configuration.
+# Moment of Truth
+![image](https://github.com/user-attachments/assets/9a6323e2-b9ae-4cfa-8639-f7393b2e59f0)
 
-    '''
-    sudo dnf install mod_ssl
-    '''   
-   
+We have achieved https status. 
 
-2. 
+![image](https://github.com/user-attachments/assets/20137f8b-ac40-442a-a930-6ab54d9aeedc)
+It doesn't like us because it's a self signed certificate. 
+
+![image](https://github.com/user-attachments/assets/86556027-1b27-4962-ab32-9c762c3edf9d)
+But we do have a working certificate!
+# AI Reflection
+I took a lot of inspiration from the prompt from our previous lab [Certificate Authority AI Lab](https://github.com/sullivaneg/SEC260/wiki/Setting-up-a-Certificate-Authority-on-Rocky-Linux-8.6), however I updated it with changes reflected in the first lab and specific needs for the current lab. Aside from one or two changes in specific file paths that I didn't specify in my prompt, the output from the AI gave me no errors and I was able to complete the lab in like ~20 minutes. 
+
+
