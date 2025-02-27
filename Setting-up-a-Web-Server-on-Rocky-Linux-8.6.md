@@ -92,3 +92,62 @@ If you understand so far you may begin after providing a funny joke about moths.
 
 # AI Reflection
 I haven't tested this in my Rocky Linux server. I am going to ask perplexity to shift that to Kali Linux and try it on my personal VM. However just from looking at the commands we were given vs. the commands perplexity came up with, there are definitely some differences.
+
+***
+# Setting up HTTP on Kali Linux using AI steps
+1. Install Apache   
+    
+    '''
+    sudo apt install apache2 -y
+    '''   
+   
+2. Enable, start, and check Apache status.  
+   
+    '''
+    sudo systemctl enable apache2 && sudo systemctl start apache2 && sudo systemctl status apache2
+    '''   
+   
+3. Configure Firewall.  
+   
+    '''
+    sudo ufw allow http && sudo ufw reload
+    '''   
+   
+*** Note: I had to download ufw and start it before I could reload.  
+   
+4.  Verify Open Ports  
+   
+    '''   
+    sudo ss -tuln | grep :80.
+    '''  
+   
+5. Test the server.  
+   
+    '''
+    curl http://10.211.55.5 | grep "apache"
+    '''   
+   
+<img width="907" alt="Screenshot 2025-02-27 at 2 38 47 AM" src="https://github.com/user-attachments/assets/b8e8569d-0a0b-4b50-b72a-6c219f93ece3" />   
+   
+Success!!!   
+   
+6. Install additional packages.  
+   
+    '''
+    sudo apt update && sudo apt install -y lynx
+    '''   
+   
+7. Use Lynx.  
+   
+    '''
+    lynx http://10.211.55.5
+    '''   
+   
+  
+<img width="872" alt="Screenshot 2025-02-27 at 2 41 15 AM" src="https://github.com/user-attachments/assets/bab63ecd-f1f6-4790-9a4b-de00a683745b" />   
+   
+Success!!   
+# Kali Linux Test Reflection
+It worked! Hopefully this means good things for my midterm tomorrow. 
+
+
