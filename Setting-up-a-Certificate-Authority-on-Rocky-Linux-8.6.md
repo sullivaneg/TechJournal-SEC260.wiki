@@ -38,19 +38,19 @@ Final Output: Run individually "cat" commands to display the cacert.pem on CA, a
 Ok, that's everything. If you understand so far, then you may begin after providing a funny joke or saying involving cats.
 # Steps provided
 ### On the CA server
-1. create a directory for the CA  
- 
-    '''   
+1. create a directory for the CA   
+   
+    '''
     mkdir -p /root/ca
-    cd /root/ca   
+    cd /root/ca
     '''   
-  
+
 2. Generate the CA Private Key   
    
     '''
     openssl genrsa -out ca.key 2048
     '''   
-  
+
 This command creates a 2048-bit RSA private key
 3. Create the CA certificate   
 
@@ -85,26 +85,34 @@ It asked for a challenge password. I did a . so there shouldn't be one.
     cat websrv.key
     '''   
 
-4. Securely copy the CSR to the CA
-'''
-scp websrv.csr root@10.0.17.61:/root/ca/
-'''
+4. Securely copy the CSR to the CA   
+
+    '''
+    scp websrv.csr root@10.0.17.61:/root/ca/
+    '''   
+
 ### Go back to the CA server
-5. Sign the CSR to create the web server's certificate
-'''
-cd /root/ca
-openssl x509 -req -in websvr.csr -CA cacert.pem -CAkey ca.key -CAcreateserial -out websrv.crt -days 365 -sha256
-'''
+5. Sign the CSR to create the web server's certificate   
+
+    '''
+    cd /root/ca
+    openssl x509 -req -in websvr.csr -CA cacert.pem -CAkey ca.key -CAcreateserial -out websrv.crt -days 365 -sha256
+    '''   
+
 ![image](https://github.com/user-attachments/assets/99baf6d9-6a92-4587-af48-fa3d17254a9d)
-6. Securely copy the signed certificate back to the web server
-'''
-scp websrv.crt root@10.0.17.22:/root/
-'''
+6. Securely copy the signed certificate back to the web server   
+
+    '''
+    scp websrv.crt root@10.0.17.22:/root/
+    '''   
+
 ### Back to Web Server Host
-7. Display the received certificate
-'''
-cat websrv.crt
-'''
+7. Display the received certificate   
+
+    '''
+    cat websrv.crt
+    '''   
+
 # Post Lab debrief
 ### Files created
 * On CA (Host 1) (10.0.17.61): ca.key (CA private key), cacert.pem (CA Certificate), websrv.crt (Certificate)
