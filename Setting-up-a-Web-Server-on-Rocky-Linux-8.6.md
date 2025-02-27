@@ -11,31 +11,30 @@ The first section of this tech Journal will focus on setting up a HTTP server on
 ### To tidy up the OS a bit after logging in: 
 1. Change your root’s default password & do not forget it
 > * I usually create a named root user and an associated password ([Adding a new Sudo user to Linux](https://github.com/sullivaneg/SEC260/wiki/Creating-a-Named-Sudo-User-in-Linux)
-Change your system hostname permanently: FirstName ([hostnamectlLinks to an external site.](https://manpages.org/hostnamectl))
-Moment of Truth … Enter Exit to close the login session
-Hostname display check
-Login using new password check
-  Set-up Apache/HTTPD
+2. Change your system hostname permanently: FirstName
+3. Moment of Truth … Enter Exit to close the login session
+4. Hostname display check
+5. Login using new password check
 
-Via CLI, run “ip addr” to confirm you have an non-loopback IPv4 address (We'll use this IPv4 in a bit.)
-"ping -c1 google.com" for good measure  #ZeroTrust
-IF network connectivity was successful, then install Apache/httpd: dnf install -y httpd   (may take a moment)
-Enable the HTTP [DaemonLinks to an external site.](https://en.wikipedia.org/wiki/Daemon_(computing)) to start on boot && start the Apache service && check its status (1-liner): systemctl enable httpd && systemctl start httpd && systemctl status httpd | grep -i “active”
-Allow HTTP through the firewall: firewall-cmd --permanent --add-port=80/tcp
-Reload firewall config: firewall-cmd --reload
-Verify that firewall is open: firewall-cmd --query-port=80/tcp (should report "yes")
-Should you encounter issues, check Apache error logs for clues: journalctl -u httpd
- 
-Testing your server
+### Set-up Apache/HTTPD
+1. Via CLI, run “ip addr” to confirm you have an non-loopback IPv4 address (We'll use this IPv4 in a bit.)
+2. "ping -c1 google.com" for good measure  #ZeroTrust
+> * IF network connectivity was successful, then install Apache/httpd: dnf install -y httpd   (may take a moment)
+3. Enable the HTTP [DaemonLinks to an external site.](https://en.wikipedia.org/wiki/Daemon_(computing)) to start on boot && start the Apache service && check its status (1-liner): systemctl enable httpd && systemctl start httpd && systemctl status httpd | grep -i “active”
+4. Allow HTTP through the firewall: firewall-cmd --permanent --add-port=80/tcp
+5. Reload firewall config: firewall-cmd --reload
+6. Verify that firewall is open: firewall-cmd --query-port=80/tcp (should report "yes")
+*** Should you encounter issues, check Apache error logs for clues: journalctl -u httpd
 
-On the web server, let's[ curlLinks to an external site.](https://en.wikipedia.org/wiki/CURL) it:  curl -s http://Your_IP_Here | grep -i "powered by rocky linux"   
-Embracing our [CLILinks to an external site.](https://en.wikipedia.org/wiki/Command-line_interface) prowess further, let’s prepare Rocky to use applications like a web browser by installing some needed packages:
-dnf install -y [dnf-plugins-coreLinks to an external site.](https://github.com/rpm-software-management/dnf-plugins-core) 
-dnf install -y [epel-releaseLinks to an external site.](https://docs.fedoraproject.org/en-US/epel/)
-dnf [config-managerLinks to an external site.](https://dnf-plugins-core.readthedocs.io/en/latest/config_manager.html) --set-enabled powertools
-dnf update -y   (this will take a bit, so launch and enjoy snack time)
-dnf install -y [lynxLinks to an external site.](https://en.wikipedia.org/wiki/Lynx_(web_browser))
-Launch your Lynx web browser using your IPv4 address discovered earlier
+### Testing your server
+1. On the web server, let's[ curlLinks to an external site.](https://en.wikipedia.org/wiki/CURL) it:  curl -s http://Your_IP_Here | grep -i "powered by rocky linux"   
+2. Embracing our [CLILinks to an external site.](https://en.wikipedia.org/wiki/Command-line_interface) prowess further, let’s prepare Rocky to use applications like a web browser by installing some needed packages:
+3. dnf install -y [dnf-plugins-coreLinks to an external site.](https://github.com/rpm-software-management/dnf-plugins-core) 
+4. dnf install -y [epel-releaseLinks to an external site.](https://docs.fedoraproject.org/en-US/epel/)
+5. dnf [config-managerLinks to an external site.](https://dnf-plugins-core.readthedocs.io/en/latest/config_manager.html) --set-enabled powertools
+6. dnf update -y   (this will take a bit, so launch and enjoy snack time)
+7. dnf install -y [lynxLinks to an external site.](https://en.wikipedia.org/wiki/Lynx_(web_browser))
+8. Launch your Lynx web browser using your IPv4 address discovered earlier
 lynx http://Your_IP_Here
-Parse through the text, particularly the first two sentences
-You should see an Apache default test page, via Lynx
+9.Parse through the text, particularly the first two sentences
+10. You should see an Apache default test page, via Lynx
