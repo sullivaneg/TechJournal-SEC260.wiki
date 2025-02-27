@@ -64,7 +64,8 @@ If you understand so far, then you may begin after providing a funny joke or say
     sudo cp /host/websrv.key /etc/pki/tls/private/
     '''   
 
-*** Edits Made: I got rid of /host/ when I entered it since everything was stored in the home directory of the web server
+*** Edits Made: I got rid of /host/ when I entered it since everything was stored in the home directory of the web server   
+
 3. Update SSL configuration   
    
 
@@ -81,7 +82,8 @@ Add/update the following lines:
 
 *** Edits made: changed to vi because I prefer it. Leave me alone!   
 
-*** Note: Listen 443 HTTPS
+*** Note: Listen 443 HTTPS   
+
 4. Update Firewall to let through HTTPS traffic   
    
 
