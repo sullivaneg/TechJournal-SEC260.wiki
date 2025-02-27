@@ -8,6 +8,7 @@ In this environment our boxes are on the WAN. This means our default gateway wil
 1. Sign in using defaults
 2. Adduser emma
 3. usermod -aG wheel emma
+``
 ##Box Configuration
 1. sudo nmtui
 2. edit connection for ens192
