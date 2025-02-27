@@ -38,14 +38,15 @@ Final Output: Run individually "cat" commands to display the cacert.pem on CA, a
 Ok, that's everything. If you understand so far, then you may begin after providing a funny joke or saying involving cats.
 # Steps provided
 ### On the CA server
-1. create a directory for the CA   
+1. create a directory for the CA  
+ 
     '''   
     mkdir -p /root/ca
     cd /root/ca   
     '''   
-
   
 2. Generate the CA Private Key   
+   
     '''
     openssl genrsa -out ca.key 2048
     '''   
