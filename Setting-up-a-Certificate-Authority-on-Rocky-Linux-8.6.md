@@ -13,4 +13,12 @@ In this environment our boxes are on the WAN. This means our default gateway wil
 2. edit connection for ens192
 3. Changed ipv4 from automatic to manual, input an ip of 10.0.17.61, default gateway 10.0.17.2 and DNS of 1.1.1.1.
 4. Set system hostname to ca-Emma
+# Due Diligence Prelab
+## Make sure sshd is running
+1. firewall-cmd --list-all
+> * if not on the list: firewall-cmd --permanent --zone=public --add-service ssh
+2. systemctl status sshd
+> * if not enabled: systemctl enable sshd | systemctl restart sshd
+## Allow port 22 through firewall
+firewall-cmd --add-port=22/sctp
 
