@@ -51,36 +51,49 @@ If you understand so far, then you may begin after providing a funny joke or say
 
 # Generated AI steps
 ### On Host 1: Web Server
-1. Install mod_ssl, the Apache Module for SSL Support
-'''
-sudo dnf install mod_ssl
-'''
-2. Copy the certificate and private key
-'''
-sudo cp /host/websrv.crt /etc/pki/tls/certs/
-sudo cp /host/websrv.key /etc/pki/tls/private/
-'''
+1. Install mod_ssl, the Apache Module for SSL Support   
+
+    '''
+    sudo dnf install mod_ssl
+    '''   
+
+2. Copy the certificate and private key   
+
+    '''
+    sudo cp /host/websrv.crt /etc/pki/tls/certs/
+    sudo cp /host/websrv.key /etc/pki/tls/private/
+    '''   
+
 *** Edits Made: I got rid of /host/ when I entered it since everything was stored in the home directory of the web server
-3. Update SSL configuration
-'''
-sudo nano /etc/httpd/conf.d/ssl.conf
-'''
-Add/update the following lines:
-'''
-SSLCertificateFile /etc/pki/tls/certs/websrv.crt
-SSLCertificateKeyFile /etc/pki/tls/private/websrv.key
-'''
-*** Edits made: changed to vi because I prefer it. Leave me alone!
+3. Update SSL configuration   
+
+    '''
+    sudo nano /etc/httpd/conf.d/ssl.conf
+    '''   
+
+Add/update the following lines:   
+
+    '''
+    SSLCertificateFile /etc/pki/tls/certs/websrv.crt
+    SSLCertificateKeyFile /etc/pki/tls/private/websrv.key
+    '''   
+
+*** Edits made: changed to vi because I prefer it. Leave me alone!   
+
 *** Note: Listen 443 HTTPS
-4. Update Firewall to let through HTTPS traffic
-'''
-sudo firewall-cmd --permanent --add-service=https
-sudo firewall-cmd --reload
-'''
-5. Restart Apache
-'''
-sudo systemctl restart httpd
-'''
+4. Update Firewall to let through HTTPS traffic   
+
+    '''
+    sudo firewall-cmd --permanent --add-service=https
+    sudo firewall-cmd --reload
+    '''   
+
+5. Restart Apache   
+
+    '''
+    sudo systemctl restart httpd
+    '''   
+
 This should apply the new SSL configuration.
 # Moment of Truth
 ![image](https://github.com/user-attachments/assets/9a6323e2-b9ae-4cfa-8639-f7393b2e59f0)
