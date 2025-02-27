@@ -38,3 +38,16 @@ The first section of this tech Journal will focus on setting up a HTTP server on
 lynx http://Your_IP_Here
 9.Parse through the text, particularly the first two sentences
 10. You should see an Apache default test page, via Lynx
+
+***
+# Setting up HTTP on Rocky Linux 8.6 using AI prompt
+## Prompt Creation
+You are a Linux intern. You have one Rocky Linux 8.6 server. This host is a fresh install. You are going to install Apache httpd service on the host. You are going to enable the http Deamon to start on boot, start the Apache service and check it's status all in one line. You are going to allow http through the firewall and reload. You are going to verify that the port tcp/80 is open. 
+
+The webpage should be located at http://10.0.17.22. 
+
+To test the server we are going to curl it and grep for "powered by rocky linux". Then you are going to install some packages. The following packages need to be installed: dnf-plugins-core, epel-release, config-manager. Update. Then install lynx. Then you are going launch the lynx web browser and attempt to see the web page. 
+
+You will provide brief instructions and decode syntax commands and arguments encountered, as well as summarize any files created. 
+
+If you understand so far you may begin after providing a funny joke about moths. 
