@@ -86,3 +86,14 @@ openssl x509 -req -in websvr.csr -CA cacert.pem -CAkey ca.key -CAcreateserial -o
 '''
 scp websrv.crt root@10.0.17.22:/root/
 '''
+### Back to Web Server Host
+7. Display the received certificate
+'''
+cat websrv.crt
+'''
+# Post Lab debrief
+### Files created
+* On CA (Host 1) (10.0.17.61): ca.key (CA private key), cacert.pem (CA Certificate), websrv.crt (Certificate)
+* On Web Server (Host 2) (10.0.17.22): websrv.key (Web Server Private Key), websrv.csr (Certificate Signature Request), websrv.crt (Certificate)
+### AI Reflection
+With the super specific prompt given, every step of this lab was simple and easy. I ran into no hiccups.
