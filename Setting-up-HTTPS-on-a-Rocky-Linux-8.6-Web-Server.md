@@ -66,6 +66,7 @@ If you understand so far, then you may begin after providing a funny joke or say
 
 *** Edits Made: I got rid of /host/ when I entered it since everything was stored in the home directory of the web server
 3. Update SSL configuration   
+   
 
     '''
     sudo nano /etc/httpd/conf.d/ssl.conf
@@ -82,6 +83,7 @@ Add/update the following lines:
 
 *** Note: Listen 443 HTTPS
 4. Update Firewall to let through HTTPS traffic   
+   
 
     '''
     sudo firewall-cmd --permanent --add-service=https
