@@ -49,3 +49,12 @@ You will provide brief instructions and decode syntax commands and arguments enc
 
 If you understand so far, then you may begin after providing a funny joke or saying involving some type of insect.
 
+# Generated AI steps
+### On Host 1: Web Server
+1. Install mod_ssl, the Apache Module for SSL Support   
+
+    '''
+    sudo dnf install mod_ssl
+    '''   
+
+2. 
