@@ -39,14 +39,14 @@ Ok, that's everything. If you understand so far, then you may begin after provid
 # Steps provided
 ### On the CA server
 1. create a directory for the CA
-'''
-mkdir -p /root/ca
-cd /root/ca
-'''
+    '''
+    mkdir -p /root/ca
+    cd /root/ca
+    '''
 2. Generate the CA Private Key
-'''
-openssl genrsa -out ca.key 2048
-'''
+    '''
+    openssl genrsa -out ca.key 2048
+    '''
 This command creates a 2048-bit RSA private key
 3. Create the CA certificate
 '''
