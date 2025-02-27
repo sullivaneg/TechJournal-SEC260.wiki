@@ -51,3 +51,44 @@ To test the server we are going to curl it and grep for "powered by rocky linux"
 You will provide brief instructions and decode syntax commands and arguments encountered, as well as summarize any files created. 
 
 If you understand so far you may begin after providing a funny joke about moths. 
+## AI step output
+1. Install and configure Apache   
+   
+    '''
+    sudo dnf install httpd -y && sudo systemctl enable --now httpd && sudo systemctl status httpd
+    '''   
+   
+2. Configure firewall   
+   
+    '''
+    sudo firewall-cmd --permanent --add-service=http && sudo firewall-cmd --reload
+    '''
+   
+3. Verify Open Ports   
+   
+    '''
+    sudo ss -tuln | grep :80
+    '''   
+   
+4. Test the server   
+   
+    '''
+    curl http://10.0.17.22 | grep -i "powered by rocky linux"
+    '''   
+   
+5. Install additional packages   
+   
+    '''
+    sudo dnf install dnf-plugins-core epel-release -y && sudo dng config-manager --set-enabled powertools && sudo dnf update -y
+    '''   
+   
+6. Install and Use Lynx   
+   
+    '''
+    sudo dnf install lynx -y && lynx http://10.0.17.22
+    '''   
+
+***
+
+# AI Reflection
+I haven't tested this in my Rocky Linux server. I am going to ask perplexity to shift that to Kali Linux and try it on my personal VM. However just from looking at the commands we were given vs. the commands perplexity came up with, there are definitely some differences.
