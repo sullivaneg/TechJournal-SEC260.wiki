@@ -100,14 +100,17 @@ Add/update the following lines:
 
 This should apply the new SSL configuration.
 # Moment of Truth
-![image](https://github.com/user-attachments/assets/9a6323e2-b9ae-4cfa-8639-f7393b2e59f0)
+![image](https://github.com/user-attachments/assets/9a6323e2-b9ae-4cfa-8639-f7393b2e59f0)   
+
 
 We have achieved https status. 
 
-![image](https://github.com/user-attachments/assets/20137f8b-ac40-442a-a930-6ab54d9aeedc)
+![image](https://github.com/user-attachments/assets/20137f8b-ac40-442a-a930-6ab54d9aeedc)   
+
 It doesn't like us because it's a self signed certificate. 
 
-![image](https://github.com/user-attachments/assets/86556027-1b27-4962-ab32-9c762c3edf9d)
+![image](https://github.com/user-attachments/assets/86556027-1b27-4962-ab32-9c762c3edf9d)   
+
 But we do have a working certificate!
 # AI Reflection
 I took a lot of inspiration from the prompt from our previous lab [Certificate Authority AI Lab](https://github.com/sullivaneg/SEC260/wiki/Setting-up-a-Certificate-Authority-on-Rocky-Linux-8.6), however I updated it with changes reflected in the first lab and specific needs for the current lab. Aside from one or two changes in specific file paths that I didn't specify in my prompt, the output from the AI gave me no errors and I was able to complete the lab in like ~20 minutes. 
