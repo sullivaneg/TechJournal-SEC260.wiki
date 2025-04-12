@@ -16,17 +16,71 @@ component level, and select appropriate measures for resolution
 * Analyze and design web system configurations in relation to the network infrastructure
 * Describe and discuss the critical role that web systems play in an organization, both internally and externally
 
-# Lab Journals and Class Content
-## Module
-> [[]]
-
-## Module
-> [[]]
-
-## Module
-> [[]]
 # Assessments
 [Assessment #1: Midterm](https://github.com/sullivaneg/SEC260/wiki/Midterm-%231)
+
+# Lab Journals and Class Content
+## Module 1
+### Module 1.1: Introduction
+> Founding of the "web"    
+
+### Module 1.2: HTML & VI
+> [[Basic HTML Page]]
+
+## Module 1.2
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
+## Module
+> [[]]
+
 
 # Main Concepts
 * Rocky Linux 8.6 Web Servers
