@@ -21,11 +21,11 @@ component level, and select appropriate measures for resolution
 
 # Lab Journals and Class Content
 ## Module 1
-### Module 1.1: Introduction
-> Founding of the "web"    
-
-### Module 1.2: HTML & VI
-> [[Basic HTML Page]]
+> ### Module 1.1: Introduction
+> > Founding of the "web"    
+> 
+> ### Module 1.2: HTML & VI
+> > [[Basic HTML Page]]
 
 ## Module 1.2
 > [[]]
