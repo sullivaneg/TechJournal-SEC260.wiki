@@ -26,7 +26,12 @@ Directory transversal attacks are harmful because they can allow attackers to ac
 >    
 > 2. Check modsec_audit.log    
 >    
-> 
+> ![image](https://github.com/user-attachments/assets/f472adad-3dec-42e6-8e34-09e77f4601b0)     
+
+
+***
+
+
 
 
 
