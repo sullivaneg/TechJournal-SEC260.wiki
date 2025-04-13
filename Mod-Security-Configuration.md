@@ -36,3 +36,14 @@ Mod security is an open-source Web Application Firewall that can be used with Ap
 > 1. cp welcome.conf welcome.txt
 > 2. rm welcome.conf
 > 3. systemctl restart httpd
+
+
+***
+
+# Download and Installation
+### Step 1: Install Mod_security Package on Apache-based VM (Rocky Linux VM)
+> [root@localhost]# def install mod_security -y
+
+### Step 2: Check and confirm the integration of the module into Apache
+> 1. Find the configuration file generated with the default rules at /etc/httpd/conf.d/mod_security.conf      
+> 
