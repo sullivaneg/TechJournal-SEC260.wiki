@@ -59,4 +59,9 @@ Mod security is an open-source Web Application Firewall that can be used with Ap
 
 ### Step 3: Reviewing Configuration and Log Files
 The Mod_Security Configuration file has the path for the rules that we can add for customization and can help and the log file. 
-> 1. Inspect /etc/httpd/conf.d/mod_security.conf and verify 
+> 1. Inspect /etc/httpd/conf.d/mod_security.conf and verify that the activated_rules folder is there:
+> ```
+> # ModSecurity Core Rules Set configuration
+> IncludeOptional modsecurity.d/*.conf
+> IncludeOptional modsecurity.d/activated_rules/*.conf
+> ```
