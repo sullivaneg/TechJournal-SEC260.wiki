@@ -27,3 +27,7 @@ Mod security is an open-source Web Application Firewall that can be used with Ap
 > https://10.0.17.22/?../../boot
 > Nothing happens but it allows me to pass it through.
 > ![image](https://github.com/user-attachments/assets/745a3ae7-0834-40f9-815a-9e331bb1b6f8)
+6. Prelab simulated attack #2:
+> https://10.0.17.22??<script>XSS Attack</script>
+> Again nothing happened but the server let me pass it through. 
+> 
