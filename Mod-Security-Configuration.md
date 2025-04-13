@@ -26,3 +26,4 @@ Mod security is an open-source Web Application Firewall that can be used with Ap
 5. Prelab simulated attack #1: 
 > https://10.0.17.22/?../../boot
 > Nothing happens but it allows me to pass it through.
+> ![image](https://github.com/user-attachments/assets/745a3ae7-0834-40f9-815a-9e331bb1b6f8)
