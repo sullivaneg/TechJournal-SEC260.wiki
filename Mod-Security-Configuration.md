@@ -68,5 +68,9 @@ The Mod_Security Configuration file has the path for the rules that we can add f
 >     
 > ![image](https://github.com/user-attachments/assets/4172c345-86b0-4d89-a264-8c55364cccb0)   
 >     
-> 
+> 2. Verify that the log file was created at /var/log/httpd/modsec_audit.log    
+>    
+> ![image](https://github.com/user-attachments/assets/a8f3a8d7-6fbf-4db5-9772-e4fa3ab286ce)    
+
+
 
