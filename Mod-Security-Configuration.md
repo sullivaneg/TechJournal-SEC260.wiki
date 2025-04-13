@@ -52,8 +52,12 @@ Mod security is an open-source Web Application Firewall that can be used with Ap
 > ![image](https://github.com/user-attachments/assets/254b1894-6df6-4bab-8c28-045032b70832)      
 >      
 > 2. Restart Apache and verify that the Mod_security module is loaded on restart.     
-> ''' systemctl restart httpd '''    
-> ''' tail /etc/httpd/logs/error.log '''    
+> '''    
+> systemctl restart httpd     
+> '''        
+> '''    
+> tail /etc/httpd/logs/error.log     
+> '''    
 >    
 > 
 
