@@ -19,6 +19,10 @@ component level, and select appropriate measures for resolution
 # Assessments
 [Assessment #1: Midterm](https://github.com/sullivaneg/SEC260/wiki/Midterm-%231)
 
+# Additional Lab Concepts
+* [[Setting up a Web Server on Rocky Linux 8.6]]
+* [Using AI as a Tool](https://github.com/sullivaneg/SEC260/wiki/Using-AI-as-a-Tool)
+
 # Lab Journals and Class Content
 ## Module 1
 > ### Module 1.1: Introduction
@@ -27,64 +31,109 @@ component level, and select appropriate measures for resolution
 > ### Module 1.2: HTML & VI
 > [[Basic HTML Page]]
 
-## Module 1.2
-> [[]]
+## Module 2
+> ### Module 2.1: Web Resources & Paths
+> [[HTML Links and URL Lab]]    
+> [[HTTPD-Change Port]]  
+> 
+> ### Module 2.2: HTTP Methods, Status & Headers
+> [[Telnet, NC, CURL and HTTP]]      
+> [[HTTP Headers]]      
+> [[HTTP Status Code]]      
 
-## Module
-> [[]]
+## Module 3
+> ### Module 3.1: GET & POST
+> [[GET and POST Class Activity]]        
+> 
+> ### Module 3.2: Crypto + HTTPS
+> [[TLS Captures and Decode]]      
 
-## Module
-> [[]]
+## Module 4
+> ### Module 4.1: Quiz 1   
+> 
+> ### Module 4.2: CAs & PKI
+> [Certificate Authority AI Lab](https://github.com/sullivaneg/TechJournal-SEC260/wiki/Setting-up-a-Certificate-Authority-on-Rocky-Linux-8.6)    
 
-## Module
-> [[]]
+## Module 5
+> ### Module 5.1: Hashes + Digital Certs
+> [Configure Apache for HTTPS with AI](https://github.com/sullivaneg/TechJournal-SEC260/wiki/Setting-up-HTTPS-on-a-Rocky-Linux-8.6-Web-Server)    
+> 
+> ### Module 5.2: Decrypting TLS
+> [[Decrypting TLS via Wireshark]]
 
-## Module
-> [[]]
+## Module 6
+> ### Module 6.1: MiTM
+> [[MiTM Proxy Lab]]   
+> 
+> ### Module 6.2: Assessment
+> [[Midterm #1]]
 
-## Module
-> [[]]
+## Module 7 
+> ### Module 7.1: Apache       
+> [[Apache for Virtual Hosts]]    
+> 
+> ### Module 7.2: Hardening    
+> [[Basic Apache Hardening]]
 
-## Module
-> [[]]
+## Module 8
+> ### Module 8.1: Mod_Security       
+> [[Mod Security Configuration]]     
+> [[Mod_Security Attack Protection]]     
+> [[Mod_Evasive Lab]]    
+> 
+> ### Module .2: IIS     
+> [[IIS Install and Configuration]]     
+> [[IIS Security Assignment]]     
 
-## Module
-> [[]]
+## Module 10
+> ### Module 10.1: OWASP Intro      
+> [[OWASP Top 10 Partner Activity]]     
+> 
+> ### Module 10.2: Quiz 2
+> Quiz 2
 
-## Module
-> [[]]
+## Module 11
+> ### Module 11.1: Javascript Info and XSS       
+> [[Reflective and Stored XSS Activity]]      
+> 
+> ### Module 11.2: XSRF and Path Traversal    
+> [[OWASP Class Lab 2 - Gruyere]]
 
-## Module
-> [[]]
+## Module 12 
+> ### Module 12.1: PHP Intro + Web Shells     
+> [[PHP Shell Lab]]    
+>      
+> ### Module 12.2: SQL Basics     
+> [[Install MySQL on PHP Server]]      
+> [[Create MySQL Database]]
 
-## Module
-> [[]]
+## Module 
+> ### Module .1: 
+>     
+> 
+> ### Module .2: 
+> 
 
-## Module
-> [[]]
+## Module 
+> ### Module .1: 
+>     
+> 
+> ### Module .2: 
+> 
 
-## Module
-> [[]]
+## Module 
+> ### Module .1: 
+>     
+> 
+> ### Module .2: 
+> 
 
-## Module
-> [[]]
+## Module 
+> ### Module .1: 
+>     
+> 
+> ### Module .2: 
+> 
 
-## Module
-> [[]]
-
-## Module
-> [[]]
-
-## Module
-> [[]]
-
-## Module
-> [[]]
-
-
-# Main Concepts
-* Rocky Linux 8.6 Web Servers
-* [[Apache]]
-* [Using AI as a Tool](https://github.com/sullivaneg/SEC260/wiki/Using-AI-as-a-Tool)
 
 # 
