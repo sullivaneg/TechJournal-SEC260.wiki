@@ -42,6 +42,8 @@ Directory transversal attacks are harmful because they can allow attackers to ac
 >    
 > ![image](https://github.com/user-attachments/assets/5ba2f753-afb0-4023-80ce-c523ebee3e15)    
 >      
+> In my error you can see that it says “Host Header is a numeric ip address”. To combat this I could go to my /etc/hosts file (I’m using Kali Linux) and change 10.0.17.22 to evil.com or some other hostname and try to telnet again.
+
 
 
 
