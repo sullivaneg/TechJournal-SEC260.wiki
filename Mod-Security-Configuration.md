@@ -1,0 +1,19 @@
+# Introduction
+Mod security is an open-source Web Application Firewall that can be used with Apache. In this lab the goal is to compile and install the Mod_security module. From canvas "the Core Rules use the following techniques:
+* **HTTP Protection** – detects violations of the HTTP protocol and a locally defined usage policy
+* **Real-time Blacklist Lookups** – utilizes 3rd Party IP Reputation
+* **Web-based Malware Detection** – identifies malicious web content by check against the Google Safe Browsing API.
+* **HTTP Denial of Service Protections** – defends against HTTP Flooding and Slow HTTP DoS Attacks.
+* **Common Web Attacks Protection** – detects common web application attacks
+* **Automation Detection** – Detects bots, crawlers, scanners and other recognizable malicious activity
+* **Integration with AV Scanning for File Uploads** – detects malicious files uploaded through the web application.
+* **Tracking Sensitive Data** – Tracks Credit Card usage and blocks leakages.
+* **Trojan Protection** – Detects access to Trojans horses.
+* **Identification of Application Defects** – alerts on application misconfigurations.
+* **Error Detection and Hiding** – Disguises error messages sent by the server. "
+
+
+***
+
+# Pre-Lab
+
