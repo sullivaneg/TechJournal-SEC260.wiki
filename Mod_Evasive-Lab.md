@@ -40,8 +40,8 @@ EPEL no longer provides mod_evasive so we will have to install it manually.
 > </IfModule> ```
 
 ### Step 6: Set Up Log Directory
-> 1. ```mkdir -p /var/log/httpd/mod_evasive
-> 2. ``` chown apache:apache /var/log/httpd/mod_evasive
+> 1. ```mkdir -p /var/log/httpd/mod_evasive```
+> 2. ``` chown apache:apache /var/log/httpd/mod_evasive```
 
 ### Step 7: Restart Apache
 > ```systemctl restart httpd```
