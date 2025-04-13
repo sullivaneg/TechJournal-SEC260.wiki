@@ -14,15 +14,12 @@ EPEL no longer provides mod_evasive so we will have to install it manually.
 > ``` dnf install httpd-devel gcc make ```
 
 ### Step 2: Download mod_evasive source code
-> ```cd /usr/local/src```     
-> ```git clone https://github.com/jzdziarski/mod_evasive.git```
+> 1. ```cd /usr/local/src```     
+> 2. ```git clone https://github.com/jzdziarski/mod_evasive.git```
 
 ### Step 3: Extract and Compile
-> ``` 
-> cd mod_evasive 
-> gcc -fPIC -shared -I/usr/include/httpd -c mod_evasive20.c
-ld -shared -o mod_evasive20.so mod_evasive20.o
-sudo cp mod_evasive20.so /etc/httpd/modules/ ```
+> 1. ``` cd mod_evasive ```     
+> 2. ```gcc -fPIC -shared -I/usr/include/httpd -c mod_evasive20.c ld -shared -o mod_evasive20.so mod_evasive20.o sudo cp mod_evasive20.so /etc/httpd/modules/ ```
 
 ### Step 4: Verify Module Installation
 > ```httpd -M | grep evasive ```
