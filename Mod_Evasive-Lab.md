@@ -28,7 +28,7 @@ EPEL no longer provides mod_evasive so we will have to install it manually.
 ### Step 5: Create Configuration File
 > 1. ``` sudo vi /etc/httpd/conf.d/mod_evasive.conf ```     
 > 2. Add these parameters
-> > <IfModule mod_evasive20.c>      
+> > ``` <IfModule mod_evasive20.c>      
 > > DOSHashTableSize    3097      
 > > DOSPageCount        2   
 > > DOSSiteCount        50
@@ -37,7 +37,7 @@ EPEL no longer provides mod_evasive so we will have to install it manually.
 > > DOSBlockingPeriod   10     
 > > DOSEmailNotify      admin@yourdomain.com     
 > > DOSLogDir           "/var/log/httpd/mod_evasive"      
-> > </IfModule> 
+> > </IfModule> ```
 
 ### Step 6: Set Up Log Directory
 > 1. ```mkdir -p /var/log/httpd/mod_evasive```
