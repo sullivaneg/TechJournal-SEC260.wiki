@@ -33,9 +33,9 @@ Mod security is an open-source Web Application Firewall that can be used with Ap
 > ![image](https://github.com/user-attachments/assets/5283ee8e-0ef2-45ce-adb2-22ced7342fb3)
 7. Disable Apache "Testing 123" sample page
 > Rename /etc/httpd/conf.d/welcome.conf to something without conf so it doesn't load.
-> 1. cp welcome.conf welcome.txt
-> 2. rm welcome.conf
-> 3. systemctl restart httpd
+> 1. ``` cp welcome.conf welcome.txt ```
+> 2. ``` rm welcome.conf ```
+> 3. ``` systemctl restart httpd ```
 
 
 ***
