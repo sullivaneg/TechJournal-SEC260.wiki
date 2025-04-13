@@ -31,6 +31,19 @@ Directory transversal attacks are harmful because they can allow attackers to ac
 
 ***
 
+# Telnet Web Client
+> 1. ``` telnet 10.0.17.22 80
+> GET / HTTP/1.1
+> Host: 10.0.17.22 ```    
+>    
+> ![image](https://github.com/user-attachments/assets/3e0434b4-50b7-4270-a2eb-7d9ce8d93e01)    
+>    
+> 2. Check audit logs    
+>    
+> ![image](https://github.com/user-attachments/assets/5ba2f753-afb0-4023-80ce-c523ebee3e15)    
+>      
+
+
 
 
 
