@@ -102,3 +102,5 @@ This is to disable a rule that might cause problems in our lab environment.
 > 3. Comment out the line ``` SecRule REQUEST_HEADERS:Host "^[\d.:+$""phase:2,rev:'2',:ver... ```
 > 4. Save file
 > 5. ```systemctl restart httpd ```
+
+*NOTE: THIS FILE DIDN'T EXIST IN MY FOLDER SO IF PROBLEMS COME UP LATER I'M GOING TO COME BACK TO THIS *
