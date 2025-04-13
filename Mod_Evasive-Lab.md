@@ -19,8 +19,9 @@ EPEL no longer provides mod_evasive so we will have to install it manually.
 > 3. ```git clone https://github.com/jzdziarski/mod_evasive.git```
 
 ### Step 3: Extract and Compile
-> 1. ``` cd mod_evasive ```     
-> 2. ```gcc -fPIC -shared -I/usr/include/httpd -c mod_evasive20.c ld -shared -o mod_evasive20.so mod_evasive20.o sudo cp mod_evasive20.so /etc/httpd/modules/ ```
+> 1. ``` cd mod_evasive ```    
+> 2. ```sudo dnf install -y redhat-rpm-config gcc-c++ libtool```     
+> 3. ```sudo apxs -cia mod_evasive20.c```
 
 ### Step 4: Verify Module Installation
 > ```httpd -M | grep evasive ```
