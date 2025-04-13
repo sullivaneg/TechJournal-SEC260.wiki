@@ -64,4 +64,8 @@ The Mod_Security Configuration file has the path for the rules that we can add f
 > # ModSecurity Core Rules Set configuration
 > IncludeOptional modsecurity.d/*.conf
 > IncludeOptional modsecurity.d/activated_rules/*.conf
-> ```
+> ```    
+>     
+> ![image](https://github.com/user-attachments/assets/b8cd2510-71fa-4ba2-a616-70b941f9219a)    
+> 
+
