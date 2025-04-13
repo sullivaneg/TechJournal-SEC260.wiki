@@ -46,6 +46,8 @@ Mod security is an open-source Web Application Firewall that can be used with Ap
 
 ### Step 2: Check and confirm the integration of the module into Apache
 > 1. Find the configuration file generated with the default rules at /etc/httpd/conf.d/mod_security.conf      
+>    
 > ![image](https://github.com/user-attachments/assets/5ad36006-6afa-4e13-8906-51d2b5b7ffa2)      
+>      
 > 
 
