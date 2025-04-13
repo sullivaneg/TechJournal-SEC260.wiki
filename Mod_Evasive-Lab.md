@@ -9,3 +9,39 @@ NOTE: This lab was originally made for CentOS 7, this documentation will reflect
 ***
 
 # Installing mod_evasive
+EPEL no longer provides mod_evasive so we will have to install it manually.
+### Step 1: Install dependencies
+> ``` dnf install httpd-devel gcc make ```
+
+### Step 2: Download mod_evasive source code
+> ``` cd /usr/local/src
+> wget http://www.zdziarski.com/blog/wp-content/uploads/2010/02/mod_evasive_1.10.1.tar.gz ```
+
+### Step 3: Extract and Compile
+> ``` tar xzf mod_evasive_1.10.1.tar.gz
+> cd mod_evasive 
+> sudo apxs -cia mod_evasive20.c ```
+
+### Step 4: Verify Module Installation
+> ```httpd -M | grep evasive ```
+
+### Step 5: Create Configuration File
+> 1. ``` sudo vi /etc/httpd/conf.d/mod_evasive.conf ```     
+> 2. Add these parameters
+> ``` <IfModule mod_evasive20.c>
+>      DOSHashTableSize    3097
+>      DOSPageCount        2
+>      DOSSiteCount        50
+>      DOSPageInterval     1
+>      DOSSiteInterval     1
+>      DOSBlockingPeriod   10
+>      DOSEmailNotify      admin@yourdomain.com
+>      DOSLogDir           "/var/log/httpd/mod_evasive"
+> </IfModule> ```
+
+### Step 6: Set Up Log Directory
+> 1. ```sudo mkdir -p /var/log/httpd/mod_evasive
+> 2. ``` sudo chown apache:apache /var/log/httpd/mod_evasive
+
+### Step 7: Restart Apache
+> ```systemctl restart httpd```
