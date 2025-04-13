@@ -30,4 +30,4 @@ Mod security is an open-source Web Application Firewall that can be used with Ap
 6. Prelab simulated attack #2:
 > https://10.0.17.22??<script>XSS Attack</script>
 > Again nothing happened but the server let me pass it through. 
-> 
+> ![image](https://github.com/user-attachments/assets/5283ee8e-0ef2-45ce-adb2-22ced7342fb3)
