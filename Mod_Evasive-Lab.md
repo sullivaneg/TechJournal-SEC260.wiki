@@ -29,9 +29,9 @@ EPEL no longer provides mod_evasive so we will have to install it manually.
 > 1. ``` sudo vi /etc/httpd/conf.d/mod_evasive.conf ```     
 > 2. Add these parameters
 > > <IfModule mod_evasive20.c>      
-> > DOSHashTableSize    3097     
-> > DOSPageCount        2      
-> > DOSSiteCount        50     
+> > DOSHashTableSize    3097      
+> > DOSPageCount        2   
+> > DOSSiteCount        50
 > > DOSPageInterval     1     
 > > DOSSiteInterval     1     
 > > DOSBlockingPeriod   10     
