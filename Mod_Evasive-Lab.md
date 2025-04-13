@@ -15,7 +15,8 @@ EPEL no longer provides mod_evasive so we will have to install it manually.
 
 ### Step 2: Download mod_evasive source code
 > 1. ```cd /usr/local/src```     
-> 2. ```git clone https://github.com/jzdziarski/mod_evasive.git```
+> 2. ``` dnf install git ```
+> 3. ```git clone https://github.com/jzdziarski/mod_evasive.git```
 
 ### Step 3: Extract and Compile
 > 1. ``` cd mod_evasive ```     
