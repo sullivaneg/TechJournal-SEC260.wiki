@@ -73,4 +73,14 @@ The Mod_Security Configuration file has the path for the rules that we can add f
 > ![image](https://github.com/user-attachments/assets/a8f3a8d7-6fbf-4db5-9772-e4fa3ab286ce)    
 
 
+***
 
+
+# Core Ruleset Configuration
+We can get custom rulesets from the official repo. They are automatically symlinked to the activated rules and made effective by default. 
+
+### Step 1: Install Mod_security_crs
+> /etc/httpd/modsecurity.d/activated_rules before this step:     
+> 
+> 1. ``` [root@web conf.d]# def install mod_security_crs ```
+> 2. Check /etc/httpd/modsecurity.d/activated_rules to make sure the rules were loaded. 
