@@ -16,4 +16,13 @@ Mod security is an open-source Web Application Firewall that can be used with Ap
 ***
 
 # Pre-Lab
-
+1. With the previous lab I now have 3 index files at the following locations:
+> * /var/www/vhosts/Emma.com/html/index.html - Emma.com index file
+> * /var/www/vhosts/Sullivan.com/html/index.html - Sullivan.com index file
+> * /var/www/html/index.html - web server index file
+2. I deleted the index files for Sullivan.com and Emma.com
+> Important note that since my HTTPS configuration in Assessment 01, I can only access my web server at **https**://10.0.17.22. http://10.0.17.22 takes me to the default apache test page.
+4. I have an existing index.html file in var/www/html
+5. Prelab simulated attack #1: 
+> https://10.0.17.22/?../../boot
+> Nothing happens but it allows me to pass it through.
