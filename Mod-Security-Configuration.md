@@ -67,5 +67,6 @@ The Mod_Security Configuration file has the path for the rules that we can add f
 > ```    
 >     
 > ![image](https://github.com/user-attachments/assets/4172c345-86b0-4d89-a264-8c55364cccb0)   
+>     
 > 
 
