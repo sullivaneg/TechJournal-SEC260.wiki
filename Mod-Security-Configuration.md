@@ -81,6 +81,24 @@ We can get custom rulesets from the official repo. They are automatically symlin
 
 ### Step 1: Install Mod_security_crs
 > /etc/httpd/modsecurity.d/activated_rules before this step:     
-> 
+>     
+> ![image](https://github.com/user-attachments/assets/db6528f0-1d94-4eaa-81bb-eccc03bbfb15)    
+>    
 > 1. ``` [root@web conf.d]# def install mod_security_crs ```
-> 2. Check /etc/httpd/modsecurity.d/activated_rules to make sure the rules were loaded. 
+> 2. Check /etc/httpd/modsecurity.d/activated_rules to make sure the rules were loaded.    
+>    
+> ![image](https://github.com/user-attachments/assets/d31fd735-48be-42c7-ae72-e8e7dc7e6516)    
+
+
+***
+
+
+# Core Ruleset Modification
+This is to disable a rule that might cause problems in our lab environment. 
+
+### Step 1: Go to /etc/httpd/modsecurity.d/activated_rules
+> 1. vi modsecurity_crs_21_protocol_anomalies.conf
+> 2. Find the rule "Check that the host header is not an IP address"
+> 3. Comment out the line ``` SecRule REQUEST_HEADERS:Host "^[\d.:+$""phase:2,rev:'2',:ver... ```
+> 4. Save file
+> 5. ```systemctl restart httpd ```
