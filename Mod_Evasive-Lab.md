@@ -18,9 +18,11 @@ EPEL no longer provides mod_evasive so we will have to install it manually.
 > ```git clone https://github.com/jzdziarski/mod_evasive.git```
 
 ### Step 3: Extract and Compile
-> ``` tar xzf mod_evasive_1.10.1.tar.gz
+> ``` 
 > cd mod_evasive 
-> sudo apxs -cia mod_evasive20.c ```
+> gcc -fPIC -shared -I/usr/include/httpd -c mod_evasive20.c
+ld -shared -o mod_evasive20.so mod_evasive20.o
+sudo cp mod_evasive20.so /etc/httpd/modules/ ```
 
 ### Step 4: Verify Module Installation
 > ```httpd -M | grep evasive ```
