@@ -77,4 +77,5 @@ On the Windows 10 Workstation: ``` http://10.0.17.18 ```
 >     
 > ![image](https://github.com/user-attachments/assets/18d3e8a2-1a05-4eef-a282-61b132aa2fb2)      
 >    
+4. Under the connections panel -> Sites -> Default Website -> Stop    
 
