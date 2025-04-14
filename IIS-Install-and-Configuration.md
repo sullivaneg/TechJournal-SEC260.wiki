@@ -118,7 +118,8 @@ From the canvas: "Anonymous authentication gives users access to the public area
 
 # Lab Questions
 ### What is the default user account that runs IIS?
-	
+IUSR
 ### Where is the path of the default location for websites with IIS?
-	
+%SystemDrive%\inetpub so in my case c:\inetpub
 ### What is the default path for web server logs?
+%SystemDrive%\inetpub\logs\LogFiles so in my case c:\inetpub\logs\LogFiles
