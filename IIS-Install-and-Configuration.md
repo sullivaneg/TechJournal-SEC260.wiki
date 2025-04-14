@@ -57,3 +57,9 @@ On the Windows 10 Workstation: ``` http://10.0.17.18 ```
 ![image](https://github.com/user-attachments/assets/20629090-5a8f-4a39-9917-7da0227ce4b4)
 
 
+***
+
+# Add a Website to IIS
+1. Open IIS Manager
+2. On the connections panel, right-click the Sites node in the tree and click "Add Website"     
+
