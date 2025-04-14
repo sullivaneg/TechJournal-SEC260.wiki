@@ -99,5 +99,7 @@ From the canvas: "Anonymous authentication gives users access to the public area
 
 # Set "Default Document"    
 1. Open Notepad
-2. Create a text file with some text.
+2. Create a text file with some text.    
+![image](https://github.com/user-attachments/assets/3920c465-4b86-49e1-a422-2475b9a6775a)
+
 3. 
