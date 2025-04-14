@@ -3,11 +3,11 @@ IIS stands for Internet Information Services, it's a web server application for 
 
 ***
 # Installation
-> 1. In Server Manager -> Manage -> "Add Roles and Features"    
-> 2. Before you begin -> Next
-> 3. Select "role-based or feature-based installation"     
-> 
-> ![image](https://github.com/user-attachments/assets/ecf7cd4e-fd0f-416c-a7ef-20394881438f)     
->     
-> 4. 
+1. In Server Manager -> Manage -> "Add Roles and Features"    
+2. Before you begin -> Next
+3. Select "role-based or feature-based installation"     
+ 
+![image](https://github.com/user-attachments/assets/ecf7cd4e-fd0f-416c-a7ef-20394881438f)     
+     
+4. 
 
