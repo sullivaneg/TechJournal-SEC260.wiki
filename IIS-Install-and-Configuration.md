@@ -90,3 +90,14 @@ On the Windows 10 Workstation: ``` http://10.0.17.18 ```
 From the canvas: "Anonymous authentication gives users access to the public areas of your website without prompting them for a user name or password. You can configure anonymous authentication by using the default anonymous user account (IUSR), or you can set up a local user account for anonymous users."
 1. In the Home View click "Authentication"     
 ![image](https://github.com/user-attachments/assets/46cb5849-d478-4e50-bc20-353cff199c9a)
+2. On the Authentication page -> Anonymous Authentication -> Edit: We're going to set the security principal.
+> In the "Edit Anonymous Authentication Credentials" dialog box you can do one of the following:
+> 1. Select Application pool identity as the default is IUSR
+> 2. Select OK because the Specific user default is also IUSR.    
+
+***
+
+# Set "Default Document"    
+1. Open Notepad
+2. Create a text file with some text.
+3. 
