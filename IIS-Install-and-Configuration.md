@@ -1,0 +1,10 @@
+# Introduction
+IIS stands for Internet Information Services, it's a web server application for Windows Servers. It is not active by default but can be enabled as a server "role". The goal for this lab is to install and configure IIS on our Windows Server VM.
+
+***
+# Installation
+> 1. In Server Manager -> Manage -> "Add Roles and Features"    
+> 2. Before you begin -> Next
+> 3. Select "role-based or feature-based installation"     
+> 
+> 
