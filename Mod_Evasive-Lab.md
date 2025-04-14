@@ -9,40 +9,13 @@ NOTE: This lab was originally made for CentOS 7, this documentation will reflect
 ***
 
 # Installing mod_evasive
-EPEL no longer provides mod_evasive so we will have to install it manually.
-### Step 1: Install dependencies
-> ``` dnf install httpd-devel gcc make ```
+EPEL no longer provides mod_evasive so we will have to install it differently. 
 
-### Step 2: Download mod_evasive source code
-> 1. ```cd /usr/local/src```     
-> 2. ``` dnf install git ```
-> 3. ```git clone https://github.com/jzdziarski/mod_evasive.git```
+### Step 1: Install wget
+> 1. ``` def update ```
+> 2. ``` dnf install wget ```
 
-### Step 3: Extract and Compile
-> 1. ``` cd mod_evasive ```    
-> 2. ```sudo dnf install -y redhat-rpm-config gcc-c++ libtool```     
-> 3. ```sudo apxs -cia mod_evasive20.c```
+### Step 2: wget the package
+> ``` wget https://pkgs.sysadmins.ws/e18/base/x86_64/raven-release-1.0-3.e18.noarch.rpm ```
 
-### Step 4: Verify Module Installation
-> ```httpd -M | grep evasive ```
-
-### Step 5: Create Configuration File
-> 1. ``` sudo vi /etc/httpd/conf.d/mod_evasive.conf ```     
-> 2. Add these parameters
-> > ``` <IfModule mod_evasive20.c>      
-> > DOSHashTableSize    3097      
-> > DOSPageCount        2   
-> > DOSSiteCount        50
-> > DOSPageInterval     1     
-> > DOSSiteInterval     1     
-> > DOSBlockingPeriod   10     
-> > DOSEmailNotify      admin@yourdomain.com     
-> > DOSLogDir           "/var/log/httpd/mod_evasive"      
-> > </IfModule> ```
-
-### Step 6: Set Up Log Directory
-> 1. ```mkdir -p /var/log/httpd/mod_evasive```
-> 2. ``` chown apache:apache /var/log/httpd/mod_evasive```
-
-### Step 7: Restart Apache
-> ```systemctl restart httpd```
+### Step 3: 
