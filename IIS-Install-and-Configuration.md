@@ -52,3 +52,5 @@ IIS stands for Internet Information Services, it's a web server application for 
 
 9. **"Confirm Installation Selections"** Page -> Install
 
+### Verify that IIS installed successfully
+On the Windows 10 Workstation: ``` http://10.0.17.18 ```
