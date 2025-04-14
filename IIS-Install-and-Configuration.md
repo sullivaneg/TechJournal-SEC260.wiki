@@ -9,7 +9,9 @@ IIS stands for Internet Information Services, it's a web server application for 
  
 ![image](https://github.com/user-attachments/assets/ecf7cd4e-fd0f-416c-a7ef-20394881438f)     
      
-4. **"Server Selection"** Page -> Select a server from the server pool, select desired computer.     
-
+4. **"Server Selection"** Page -> Select a server from the server pool, select desired computer.    
+ 
+![image](https://github.com/user-attachments/assets/39af19db-5b31-4376-89d1-86ba0173bdf4)    
+    
 
 
