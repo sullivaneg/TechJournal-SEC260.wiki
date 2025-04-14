@@ -18,6 +18,19 @@ IIS stands for Internet Information Services, it's a web server application for 
 >     
 > ![image](https://github.com/user-attachments/assets/15503915-cee2-457b-a0a6-97693e0e96ad)    
 >    
+> Next
+
+6. **"Select Features"** Page -> Notice the preselected role services     
+> * .NET Framework 4.7 Features (2 of 7 installed)
+> * * .NET Framework 4.7 (Installed)
+> * * WCF Services (1 of 5 installed)
+> * * * TCP Port Sharing (Installed)
+> * System Data Archiver (Installed)
+> * Windows PowerShell (2 of 5 installed)
+> * * Windows Powershell 5.1 (Installed)
+> * * Windows Powershell ISE (Installed)
+> * WoW64 Support (Installed)
+> * XPS Viewer (Installed)
 
 
 
