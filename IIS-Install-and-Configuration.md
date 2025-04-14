@@ -31,7 +31,24 @@ IIS stands for Internet Information Services, it's a web server application for 
 > * * Windows Powershell ISE (Installed)
 > * WoW64 Support (Installed)
 > * XPS Viewer (Installed)
+    
+7. **"Web Server Role (IIS)"** Page -> Next 
+8. **"Select Role Services"** Page -> Note preselected role services
+> My Installed Roles
+> * Web Server
+> * * Common HTTP Features
+> * * * Default Document
+> * * * Directory Browsing
+> * * * HTTP Errors
+> * * * Static Content
+> * * Health and Diagnostics
+> * * * HTTP Logging
+> * * Performance
+> * * * Static Content Compression
+> * * Security
+> * * * Request Filtering
+> * * Management Tools
+> * * * IIS Management Console
 
-
-
+9. **"Confirm Installation Selections"** Page -> Install
 
