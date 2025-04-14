@@ -63,4 +63,9 @@ On the Windows 10 Workstation: ``` http://10.0.17.18 ```
 1. Open IIS Manager
 2. On the connections panel, right-click the Sites node in the tree and click "Add Website"     
 ![image](https://github.com/user-attachments/assets/5c7176c5-438c-48cb-bc71-3bb6aa9a1382)     
-3. 
+3. In the Add Website dialog box input a name for your website in the "Site Name" box    
+> * In the "Physical Path" box click the (...) button 
+> * Go to c:\inetpub
+> * Make a New Folder called "SEC260Site"
+> * Accept the defaults for "Binding" and run on port 80
+> * Check the dialog box that says "Start Website Immediately" 
