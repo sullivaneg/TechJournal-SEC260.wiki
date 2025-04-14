@@ -102,4 +102,7 @@ From the canvas: "Anonymous authentication gives users access to the public area
 2. Create a text file with some text.    
 ![image](https://github.com/user-attachments/assets/3920c465-4b86-49e1-a422-2475b9a6775a)
 
-3. 
+3. Save file as sec260.html to desktop and *make sure to change "Save as" type to "All files" so it doesn't add .txt. 
+4. Move sec260.html to ``` c:\inetpub\SEC260Site ```
+5. Go back to IIS manager and select Emma-Website
+6. Double click "Default Document" and move sec260.html to the top of the list. 
