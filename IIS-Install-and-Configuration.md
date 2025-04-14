@@ -83,5 +83,9 @@ On the Windows 10 Workstation: ``` http://10.0.17.18 ```
 5. Under the connections panel -> Sites -> Emma-Website -> Start     
 ![image](https://github.com/user-attachments/assets/0294420f-ee3f-41b9-a235-74de2263bd01)
 
-6. 
 
+***
+
+# Configure Anonymous Authentication
+From the canvas: "Anonymous authentication gives users access to the public areas of your website without prompting them for a user name or password. You can configure anonymous authentication by using the default anonymous user account (IUSR), or you can set up a local user account for anonymous users."
+1. In the Home View click "Authentication"     
