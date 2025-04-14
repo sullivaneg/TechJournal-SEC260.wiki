@@ -14,6 +14,11 @@ IIS stands for Internet Information Services, it's a web server application for 
 ![image](https://github.com/user-attachments/assets/39af19db-5b31-4376-89d1-86ba0173bdf4)    
     
 5. **"Server Roles"** Page -> Select Web Server (IIS)
-> * Pop up box: Check the dialog box to "Include Management tools" -> Add Features
+> * Pop up box: Check the dialog box to "Include Management tools" -> Add Features     
+>     
+> ![image](https://github.com/user-attachments/assets/15503915-cee2-457b-a0a6-97693e0e96ad)    
+>    
+
+
 
 
