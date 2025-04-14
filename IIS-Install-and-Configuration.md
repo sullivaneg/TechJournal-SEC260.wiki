@@ -113,3 +113,12 @@ From the canvas: "Anonymous authentication gives users access to the public area
 
 ![image](https://github.com/user-attachments/assets/641ee8a2-cce1-40e3-be9f-5c80e362d4bf)
 
+
+***
+
+# Lab Questions
+### What is the default user account that runs IIS?
+	
+### Where is the path of the default location for websites with IIS?
+	
+### What is the default path for web server logs?
