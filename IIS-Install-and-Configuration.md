@@ -4,10 +4,12 @@ IIS stands for Internet Information Services, it's a web server application for 
 ***
 # Installation
 1. In Server Manager -> Manage -> "Add Roles and Features"    
-2. Before you begin -> Next
-3. Select "role-based or feature-based installation"     
+2. **"Before you begin"** Page -> Next
+3. **"Installation Type"** Page -> Select "role-based or feature-based installation"     
  
 ![image](https://github.com/user-attachments/assets/ecf7cd4e-fd0f-416c-a7ef-20394881438f)     
      
-4. 
+4. **"Server Selection"** Page -> Select a server from the server pool, select desired computer.     
+
+
 
