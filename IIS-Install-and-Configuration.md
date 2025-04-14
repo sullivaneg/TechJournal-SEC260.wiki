@@ -7,4 +7,7 @@ IIS stands for Internet Information Services, it's a web server application for 
 > 2. Before you begin -> Next
 > 3. Select "role-based or feature-based installation"     
 > 
-> 
+> ![image](https://github.com/user-attachments/assets/ecf7cd4e-fd0f-416c-a7ef-20394881438f)     
+>     
+> 4. 
+
