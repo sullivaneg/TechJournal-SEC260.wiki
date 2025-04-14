@@ -68,4 +68,8 @@ On the Windows 10 Workstation: ``` http://10.0.17.18 ```
 > * Go to c:\inetpub
 > * Make a New Folder called "SEC260Site"
 > * Accept the defaults for "Binding" and run on port 80
-> * Check the dialog box that says "Start Website Immediately" 
+> * Check the dialog box that says "Start Website Immediately"     
+>    
+> ![image](https://github.com/user-attachments/assets/f9a966d6-4486-4dc5-9074-e2cbe7cb4fde)    
+>
+
