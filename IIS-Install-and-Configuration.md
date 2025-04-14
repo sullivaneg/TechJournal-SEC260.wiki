@@ -78,4 +78,10 @@ On the Windows 10 Workstation: ``` http://10.0.17.18 ```
 > ![image](https://github.com/user-attachments/assets/18d3e8a2-1a05-4eef-a282-61b132aa2fb2)      
 >    
 4. Under the connections panel -> Sites -> Default Website -> Stop    
+![image](https://github.com/user-attachments/assets/bcbc3ab0-7871-47d6-ba05-8805cc3cdec7)
+
+5. Under the connections panel -> Sites -> Emma-Website -> Start     
+![image](https://github.com/user-attachments/assets/0294420f-ee3f-41b9-a235-74de2263bd01)
+
+6. 
 
