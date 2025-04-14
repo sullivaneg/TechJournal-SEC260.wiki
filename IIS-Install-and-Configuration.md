@@ -110,4 +110,5 @@ From the canvas: "Anonymous authentication gives users access to the public area
 7. Click "Add" and put in sec260.html -> enter and then move sec260.html to the top of the list. 
 8. Click on your website in the Connections panel again and restart under the Actions -> Manage Website
 9. Reload the page from my Kali browser and I should see my sec260.html file
+![image](https://github.com/user-attachments/assets/641ee8a2-cce1-40e3-be9f-5c80e362d4bf)
 
