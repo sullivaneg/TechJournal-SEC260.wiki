@@ -122,4 +122,5 @@ IUSR
 ### Where is the path of the default location for websites with IIS?
 %SystemDrive%\inetpub so in my case c:\inetpub
 ### What is the default path for web server logs?
-%SystemDrive%\inetpub\logs\LogFiles so in my case c:\inetpub\logs\LogFiles
+%SystemDrive%\inetpub\logs\LogFiles so in my case c:\inetpub\logs\LogFiles       
+![image](https://github.com/user-attachments/assets/1fc66c0c-9573-4712-b52b-b317e99ffd1e)
