@@ -21,6 +21,7 @@ Cross-site scripting (XSS) bugs are common and dangerous. They can allow bad act
 
 # Stored XSS    
 ![image](https://github.com/user-attachments/assets/867c3129-aa82-4b5d-bc71-237d08a77280)
-### 
+### Hints: 
+![image](https://github.com/user-attachments/assets/b5fe5760-4784-4aad-ab86-17ef6eb34f4c)
 
 
