@@ -61,7 +61,7 @@ ou can also do XSS by injecting a value into an HTML attribute. Inject a script 
 ### Step 3: Try to pass a script through
 > 1. In the Profile Color put ```blue' onMouseover = Window.alert('')'
 > 2. That didn't work
-> 3. ```blue' onload='alert(1)' onmouseover='alert(2)
+> 3. ```blue' onload='alert(1)' onmouseover='alert(2)```
 > 4. Anytime I go to my profile now I get this popup:    
 >     
 > <img width="1006" alt="Screenshot 2025-04-17 at 2 21 02 PM" src="https://github.com/user-attachments/assets/69c4e0f3-e672-4980-9ede-27c058443207" />     
