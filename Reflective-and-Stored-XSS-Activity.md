@@ -34,7 +34,7 @@ Cross-site scripting (XSS) bugs are common and dangerous. They can allow bad act
 ### Step 2: Pass fake img url and onerror
 > 1. ``` <img src = "fake" onerror=alert('')>```    
 >     
-> ![image](https://github.com/user-attachments/assets/b97234a1-e54b-440a-bb59-c65407f0adf4)    \
+> ![image](https://github.com/user-attachments/assets/b97234a1-e54b-440a-bb59-c65407f0adf4)      
 >  
 
 
