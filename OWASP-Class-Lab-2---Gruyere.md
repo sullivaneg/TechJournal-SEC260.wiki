@@ -3,9 +3,8 @@
 In this lab we will be completing challenges on this web page using XSS, XSRF, Information Disclosure by Path Traversal, and Data Tampering by Path Traversal.
 
 ***
-# Challenge 1: XSS
 
-## Challenge 1: Reflected XSS
+# Challenge 1.1: Reflected XSS
 Find a reflected XSS attack. What we want is a URL that when clicked on will execute a script.
 
 ### Hint 1: What does this do? ```https://google-gruyere.appspot.com/455654869077167569714335559284059847744/invalid```     
@@ -27,7 +26,7 @@ Find a reflected XSS attack. What we want is a URL that when clicked on will exe
 > ![image](https://github.com/user-attachments/assets/6669143d-3c95-495e-b6e0-3affbb82ff29)    
 >    
 
-## Challenge 2: Stores XSS
+# Challenge 1.2: Stores XSS
 Now find a stored XSS. What we want to do is put a script in a place where Gruyere will serve it back to another user.
 
 ### Step 1: Create a User account and sign in
@@ -47,7 +46,7 @@ Now find a stored XSS. What we want to do is put a script in a place where Gruye
 
 
 
-## Challenge 3: Stored XSS vis HTML Attribute
+# Challenge 1.3: Stored XSS vis HTML Attribute
 
 ***
 # Challenge 2: CSRF
