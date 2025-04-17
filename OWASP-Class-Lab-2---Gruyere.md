@@ -45,11 +45,40 @@ Now find a stored XSS. What we want to do is put a script in a place where Gruye
 > Now when we have an image that executes a script when the mouse hovers over it.
 
 
-
 # Challenge 1.3: Stored XSS vis HTML Attribute
+ou can also do XSS by injecting a value into an HTML attribute. Inject a script by setting the color value in a profile.
+
+### Step 1: Edit your profile
+> 1. Go to profile
+>    
+> <img width="699" alt="Screenshot 2025-04-17 at 2 05 00 PM" src="https://github.com/user-attachments/assets/56d6add0-5777-4276-9d44-96a1847a0221" />    
+>  
+
+### Step 2: Hint 1: The color is rendered as style='color:color'. Try including a single quote character in your color name.
+> 1. ```blue'```
+> When I returned to the profile page blue no longer had the parentheses in it. 
+
+### Step 3: Try to pass a script through
+> 1. In the Profile Color put ```blue' onMouseover = Window.alert('')'
+> 2. That didn't work
+> 3. ```blue' onload='alert(1)' onmouseover='alert(2)
+> 4. Anytime I go to my profile now I get this popup:    
+>     
+> <img width="1006" alt="Screenshot 2025-04-17 at 2 21 02 PM" src="https://github.com/user-attachments/assets/69c4e0f3-e672-4980-9ede-27c058443207" />     
+> 
 
 ***
 # Challenge 2: CSRF
+The goal here is to find a way to perform an account changing action on behalf of a logged in Gruyere user without their knowledge. Assume you can get them to visit a web page under your control.
+
+### Step 1: Look at how to delete snippets
+> 1. If I hover over the [X] that shows up next to my own snippets I see this is the URL for it. 
+>      
+> <img width="668" alt="Screenshot 2025-04-17 at 2 22 46 PM" src="https://github.com/user-attachments/assets/e177d2a9-148d-4235-bd43-3476055c0955" />      
+>    
+
+### Step 1: Try to use the URL to delete someone else's snippet
+
 
 ***
 # Challenge 3: Information Disclosure by Path Traversal
