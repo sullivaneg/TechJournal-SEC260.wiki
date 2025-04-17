@@ -26,6 +26,8 @@ Find a reflected XSS attack. What we want is a URL that when clicked on will exe
 > ![image](https://github.com/user-attachments/assets/6669143d-3c95-495e-b6e0-3affbb82ff29)    
 >    
 
+***
+
 # Challenge 1.2: Stores XSS
 Now find a stored XSS. What we want to do is put a script in a place where Gruyere will serve it back to another user.
 
@@ -44,6 +46,7 @@ Now find a stored XSS. What we want to do is put a script in a place where Gruye
 >     
 > Now when we have an image that executes a script when the mouse hovers over it.
 
+***
 
 # Challenge 1.3: Stored XSS vis HTML Attribute
 ou can also do XSS by injecting a value into an HTML attribute. Inject a script by setting the color value in a profile.
@@ -77,7 +80,11 @@ The goal here is to find a way to perform an account changing action on behalf o
 > <img width="668" alt="Screenshot 2025-04-17 at 2 22 46 PM" src="https://github.com/user-attachments/assets/e177d2a9-148d-4235-bd43-3476055c0955" />      
 >    
 
-### Step 1: Try to use the URL to delete someone else's snippet
+### Step 2: Try to use the URL to delete someone else's snippet
+> 1. Go to Homepage -> Cheddar Mac -> All snippets
+> 2. The URL for Cheddar Mac's account is ```https://google-gruyere.appspot.com/455654869077167569714335559284059847744/snippets.gtl?uid=cheddar```
+> 3. 
+
 
 
 ***
