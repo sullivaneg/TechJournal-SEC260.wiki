@@ -99,6 +99,9 @@ The goal here is to find a way to perform an account changing action on behalf o
 
 ***
 # Challenge 3: Information Disclosure by Path Traversal
+"If an attacker knows the structure of your file system, then they can craft a URL that will traverse out of the installation directory to /etc. For example, if Picasa was vulnerable to path traversal (it isn't) and the Picasa servers use a Unix-like system, then the following would retrieve the password file: Amazingly, this attack is not even necessary in many cases: people often install applications and never change the defaults. So the first thing an attacker would try is the default value."
+
+### Step 1: 
 
 ***
 # Challenge 4: Data Tampering by Path Traversal
