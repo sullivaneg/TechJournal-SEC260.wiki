@@ -80,10 +80,15 @@ The goal here is to find a way to perform an account changing action on behalf o
 > <img width="668" alt="Screenshot 2025-04-17 at 2 22 46 PM" src="https://github.com/user-attachments/assets/e177d2a9-148d-4235-bd43-3476055c0955" />      
 >    
 
-### Step 2: Try to use the URL to delete someone else's snippet
-> 1. Go to Homepage -> Cheddar Mac -> All snippets
-> 2. The URL for Cheddar Mac's account is ```https://google-gruyere.appspot.com/455654869077167569714335559284059847744/snippets.gtl?uid=cheddar```
-> 3. 
+### Step 2: Create a victim account
+> 1. Sign up -> sign in
+> 2. I created a snippet for my victim.   
+>    
+> <img width="730" alt="Screenshot 2025-04-17 at 2 29 13 PM" src="https://github.com/user-attachments/assets/f4803441-cd9f-439d-bf78-6ee71dbcfbbf" />     
+>     
+
+### Step 3: Text Victim the URL for deleting a snippet
+
 
 
 
