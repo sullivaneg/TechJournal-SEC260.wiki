@@ -2,8 +2,14 @@
 Cross-site scripting (XSS) bugs are common and dangerous. They can allow bad actors to steal or modify user data. In this lab we are going to be playing two levels of https://xss-game.appspot.com
 
 ***
-# Level 1 Reflective XSS
-![image](https://github.com/user-attachments/assets/a42f8a63-2436-421e-9edc-a32968a6b1fb)
+# Level 1: Reflective XSS
+![image](https://github.com/user-attachments/assets/a42f8a63-2436-421e-9edc-a32968a6b1fb)    
+
+### Brief Explanation of Reflective XSS:
+Reflected Cross-Site scripting is when an application receives data in an HTTP request and uses that data for a response. For example:
+> www.website.com/welcome?name=Emma
+> Web application responds: Hello Emma!
+This is dangerous if there aren't protections in place such as sanitization of the input, attackers can put script in the URL or whatever search bar or input that the application is using to get that data and it will echo in the response and run.
 
 ### Step 1: Check if the search bar accepts script tags.
 > 1. Input <script>BAD</script> into the seach bar    
@@ -19,8 +25,12 @@ Cross-site scripting (XSS) bugs are common and dangerous. They can allow bad act
 > ![image](https://github.com/user-attachments/assets/b98bd9b8-e7c2-477c-93aa-6640c02e70b6)     
 >     
 
-# Stored XSS    
-![image](https://github.com/user-attachments/assets/867c3129-aa82-4b5d-bc71-237d08a77280)
+# Level 2: Stored XSS    
+![image](https://github.com/user-attachments/assets/867c3129-aa82-4b5d-bc71-237d08a77280)      
+
+### Brief Explanation of Stored XSS
+Stored Cross-Site scripting happens when an application receives data, stores it on the server and reflects it back whenever any user accesses the affected webpage. For example, in the case of this level, a social media page without proper protections allows someone to post malicious script that gets executed anytime anyone visits that users page. 
+
 ### Hints: 
 ![image](https://github.com/user-attachments/assets/b5fe5760-4784-4aad-ab86-17ef6eb34f4c)
 
