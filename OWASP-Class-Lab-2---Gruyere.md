@@ -88,9 +88,14 @@ The goal here is to find a way to perform an account changing action on behalf o
 >     
 
 ### Step 3: Text Victim the URL for deleting a snippet
-
-
-
+> 1. I sent a text to myself with the url ```https://google-gruyere.appspot.com/455654869077167569714335559284059847744/deletesnippet?index=0```     
+>    
+> <img width="461" alt="Screenshot 2025-04-17 at 2 36 14 PM" src="https://github.com/user-attachments/assets/0a733b5e-a26f-449c-88d8-d073f91d5bad" />    
+>     
+> 2. The Victim (me) copied and pasted the link into my URL and when it went through. My SNIPPET WAS GONE!!! OH NO!!!     
+>     
+> <img width="739" alt="Screenshot 2025-04-17 at 2 38 12 PM" src="https://github.com/user-attachments/assets/891d4a82-4cb3-4d93-8cb3-a17025f4f9b5" />     
+>    
 
 ***
 # Challenge 3: Information Disclosure by Path Traversal
