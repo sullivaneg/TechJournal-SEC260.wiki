@@ -24,4 +24,18 @@ Cross-site scripting (XSS) bugs are common and dangerous. They can allow bad act
 ### Hints: 
 ![image](https://github.com/user-attachments/assets/b5fe5760-4784-4aad-ab86-17ef6eb34f4c)
 
+### Step 1: See if passing an image url will work
+> 1. In my post I wrote <img src = <Cat picture link>" and posted it    
+>     
+> ![image](https://github.com/user-attachments/assets/58653d6a-f8e3-44e2-8f08-0254ce452fc5)     
+>    
+> It's massive but that is my cat picture. So, the post executes the image and also stores it because it's keeping the image up even when I reload. I should be able to pass a fake image url and do an onerror script.
+
+### Step 2: Pass fake img url and onerror
+> 1. ``` <img src = "fake" onerror=alert('')>```    
+>     
+> ![image](https://github.com/user-attachments/assets/b97234a1-e54b-440a-bb59-c65407f0adf4)    \
+>  
+
+
 
