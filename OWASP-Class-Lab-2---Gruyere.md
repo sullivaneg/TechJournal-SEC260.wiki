@@ -137,4 +137,7 @@ My idea is that maybe I could leverage the stored XSS vulnerability in snippets 
 > For futher social engineering "Emma" could have included some text that said "Pet the cat! :3" then if the user went to pet the cat their snippet would be deleted. 
 ### Video of this attack happening:   
 
+https://github.com/user-attachments/assets/d8a59de2-ff78-4912-a3c7-b9632690c6ea
+
+
 
