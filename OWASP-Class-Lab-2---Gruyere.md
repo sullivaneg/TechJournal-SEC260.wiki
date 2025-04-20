@@ -127,3 +127,9 @@ The path traversal example shows
 > ![image](https://github.com/user-attachments/assets/97af6f18-7b4c-4b37-bbda-97cdc7cd7a62)     
 >     
 ***
+# Lab questions
+### How does Reflected XSS work?
+### How does Stored XSS work?
+### How does Stored XSS via HTML attribute work?
+### Brief description of how CSRF and XSS can be used together
+### 
