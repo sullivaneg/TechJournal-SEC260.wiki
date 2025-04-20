@@ -106,7 +106,9 @@ The path traversal example shows
 > 1. I'm going to try with /../ and incrementally add /../
 > 2. My browser is autocorrecting out the /../'s so I'm going to try ```https://google-gruyere.appspot.com/455654869077167569714335559284059847744%2f..%2fsecret.txt```
 >       
+> ![image](https://github.com/user-attachments/assets/cbfdbb14-40eb-4640-a2b3-ec59411814e2)    
 > 
+
 
 ***
 # Challenge 4: Data Tampering by Path Traversal
