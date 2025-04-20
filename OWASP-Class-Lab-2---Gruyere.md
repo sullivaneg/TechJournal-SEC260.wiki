@@ -127,3 +127,14 @@ The path traversal example shows
 > ![image](https://github.com/user-attachments/assets/97af6f18-7b4c-4b37-bbda-97cdc7cd7a62)     
 >     
 ***
+# My own challenge: See if I can use CSRF and XSS together. 
+My idea is that maybe I could leverage the stored XSS vulnerability in snippets to create a Stored XSS attack that loads the URL that will delete a snippet if anyone goes to my account.
+### User "Emma" creates a snippet
+> 1. ```<img src = "https://pngimg.com/uploads/cat/cat_PNG50533.png" onMouseover="this.src='https://google-gruyere.appspot.com/455654869077167569714335559284059847744/deletesnippet?index=0';" onMouseout="this.src=https://pngimg.com/uploads/cat/cat_PNG50533.png';">```
+> This snippet loads an image that when the mouse goes over it redirects the user to the URL that will delete on of their snippets.
+### Step 2: Sign into Victim account
+> 1.  Have victim create a snippet and then navigate to the homepage. Now if the user accidentally puts their cursor over the image it will delete their snippet. 
+> For futher social engineering "Emma" could have included some text that said "Pet the cat! :3" then if the user went to pet the cat their snippet would be deleted. 
+### Video of this attack happening:   
+
+
