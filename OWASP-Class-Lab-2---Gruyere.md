@@ -99,11 +99,29 @@ The goal here is to find a way to perform an account changing action on behalf o
 
 ***
 # Challenge 3: Information Disclosure by Path Traversal
-"If an attacker knows the structure of your file system, then they can craft a URL that will traverse out of the installation directory to /etc. For example, if Picasa was vulnerable to path traversal (it isn't) and the Picasa servers use a Unix-like system, then the following would retrieve the password file: Amazingly, this attack is not even necessary in many cases: people often install applications and never change the defaults. So the first thing an attacker would try is the default value."
+"If an attacker knows the structure of your file system, then they can craft a URL that will traverse out of the installation directory to /etc. For example, if Picasa was vulnerable to path traversal (it isn't) and the Picasa servers use a Unix-like system, then the following would retrieve the password file: Amazingly, this attack is not even necessary in many cases: people often install applications and never change the defaults. So, the first thing an attacker would try is the default value."
 
-### Step 1: 
+### Step 1: Try with /../secret.txt
+The path traversal example shows 
+> 1. I'm going to try with /../ and incrementally add /../
+> 2. My browser is autocorrecting out the /../'s so I'm going to try ```https://google-gruyere.appspot.com/455654869077167569714335559284059847744%2f..%2fsecret.txt```
+>       
+> 
 
 ***
 # Challenge 4: Data Tampering by Path Traversal
 
+### Step 1: Upload a File
+> 1. I was signed in as Emma and I uploaded a file, this was the response it gave me:    
+>    
+> ![image](https://github.com/user-attachments/assets/dcc16acb-5f24-4224-887a-4a276b77dc12)    
+>    
+> 2. Looking at that I could probably just name my user ```..``` and it would be the same location as the secret text file.     
+>     
+> ![image](https://github.com/user-attachments/assets/256961a5-2633-481d-b912-4a643588275b)     
+>    
+> 3. Navigating back to the URL from the last challenge.     
+>     
+> ![image](https://github.com/user-attachments/assets/97af6f18-7b4c-4b37-bbda-97cdc7cd7a62)     
+>     
 ***
