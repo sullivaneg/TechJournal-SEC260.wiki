@@ -107,33 +107,11 @@ component level, and select appropriate measures for resolution
 > [[Install MySQL on PHP Server]]      
 > [[Create MySQL Database]]
 
-## Module 
-> ### Module .1: 
->     
+## Module 13
+> ### Module 13.1: LAMP Stack   
+> [[MySQL and PHP Integration Lab]]     
 > 
-> ### Module .2: 
-> 
+> ### Module 13.2: SQL Injection & Prepared Statements    
+> [[MySQL Prepared Statements Lab]]    
 
-## Module 
-> ### Module .1: 
->     
-> 
-> ### Module .2: 
-> 
-
-## Module 
-> ### Module .1: 
->     
-> 
-> ### Module .2: 
-> 
-
-## Module 
-> ### Module .1: 
->     
-> 
-> ### Module .2: 
-> 
-
-
-# 
+## Module 14: Final Exam
