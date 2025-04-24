@@ -14,12 +14,102 @@ This is the study guide for my SEC-260 final, spring of 2025.
 ## PHP $_GET and $_POST
 ## Web Shell Definition
 ## Web Shell - Reasons attackers use
+
 ## SQL Overview
+### Basics
+* Structured Query Language
+* Standard query language for relational databases
+
+### How is it used / What can we do with it
+* Major DBMS's come with client tools that allow db managers and users to write SQL queries and send them to the database. 
+* Can be used from command line
+* SQL has 4 major components
+* 1. DQL (Data Query Language): used to retrieve data from db
+* 2. DML (Data Manipulation Language): Used to modify the data in a db (inserting, updating, deleting)
+* 3. DDL (Data Definition Language): Used to design tables and other database objects.
+* 4. DCL (Data Control Language): Used to control access to the data
+
 ## 4 Basic Database Operations (CRUD)
+### CRUD
+**C** - Create (Insert)       
+**R** - Read (Select)      
+**U** - Update
+**D** - Delete
+     
+### INSERT
+> Allows Data to be inserted into Database
+> Three basic components
+> * Table
+> * Column(s)
+> * Values
+> Syntax: INSERT INTO table(column(s)) VALUES (value(s))
+> * i.e: INSERT INTO Students (StudentName, LastName, StudentID, Address, City, State) VALUES ('Emma', 'Sullivan', '126839102', '123 Nunya rd', 'Burlington', 'VT');
+> * Columns and values must be same order
+
+### SELECT
+> Selects Data from Database.      
+> Syntax: SELECT column(s) FROM table WHERE condition
+> * i.e: SELECT * FROM Students WHERE City='Burlington'; 
+> * * "*" means all columns from table
+
+### WHERE
+> Added to filter results
+> Uses conditional Operators
+> * =, >, <, >=, <=, !=(<>)
+> * between x AND y
+> * IN (list)
+> * LIKE '%string' ("%" is a wild-card
+> * IS NULL
+> * NOT {BETWEEN/IN/LIKE/NULL}
+
+### AND & OR
+> * Multiple WHERE conditions are linked by AND/OR
+> * AND - All conditions True
+> * OR - At least one condition true
+> * Group with ()
+
+### UPDATE
+> Changes to Rows of Data in Table.     
+> 3 Basic Parts:
+> 1. Table Name
+> 2. Column Name
+> 3. Value to Update
+> * Can update 1+ columns
+> * Can include where Clause
+> Syntax: UPDATE table SET column = value WHERE column = value
+> * i.e: UPDATE Students SET StudentID = '1267777' WHERE StudentName = 'Emma'
+
+### DELETE
+> Removes Data.   
+> One required part: table name (you can delete all data in table or just what you want)
+> Can use WHERE to filter
+> Syntax: DELETE FROM table WHERE column = value
+> * i.e: DELETE FROM Students WHERE StudentID = NULL
+
 ## SQL Statements General Syntax
+
 ## PHP and MySQL connection
+* PHP-MySQL extension needs to be installed
+* PHP is a database client
+* * Must log into the database - so need credentials and privileges
+* * Performs a SQL query
+* * * SELECT - retrieve data to put in webpage
+* * * UPDATE - alter records in the database
+* * * DELETE
+* mysqli() is a class of functions that allows PHP to interact with the database
+* * new mysqli(server,user_name,password,database); -- to open a new connection
+* mysqli->query(query syntax) is the function to send a query
+
 ## PHP and MySQL Variables
+* Queries built with PHP scripts can include user provided variables.
+* $zip=$_POST[‘zipcode’];
+* e.g.: mysqli->query(SELECT * from customers where cust_zip=$zip);
+
 ## SQL Injection Basics
+* User can input something other than what they are supposed to when inputing a user variable. 
+* i.e (From Champlain college canvas)         
+<img width="743" alt="Screenshot 2025-04-23 at 11 29 24 PM" src="https://github.com/user-attachments/assets/44eaeeb0-f13a-4543-8137-ba6a5e0767c4" />
+
 
 ## Prepared Statements Definition
 Prepared statements make sure than an attacker is not able to change the intent of the query even if SQL injection is attempted.
