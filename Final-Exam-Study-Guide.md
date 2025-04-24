@@ -8,9 +8,61 @@ This is the study guide for my SEC-260 final, spring of 2025.
 ## JavaScript Overview
 ## JavaScript Statements
 ## JavaScript Alert and OnError
+
 ## PHP Overview
+PHP is a server-side scripting language.
+* PHP code can be embedded into HTML code
+* PHP can also be used with web template systems, web content management systems and web frameworks. 
+* PHP code is processed by a PHP interpreter implemented as a module in the web server. 
+* Config file: php.ini
+* .php file extension by defaults for the pages the server determines are handled by PHP.       
+
+### Anatomy of a PHP page
+```
+<!-- non-PHP content goes here -->
+<?php
+  $foo = 'Hello world!';
+?>
+<h1><?php echo $foo ?></h1>
+<!-- content continues (doesn't have to be HTML) -->
+```
+* PHP Tag Delimiters: Anything inside will be processed as PHP code before the page is returned -> <?php echo 'foo';?>
+
+### PHP Syntax
+* Statements separated by semicolons
+* Whitespace ignored
+* /* C-style comment */
+* // C++ style comment 
+* # Shell-style comment
+
 ## PHP Variables
+* $var = 'value';
+* Must start with letter or underscore (Can have letters, numbers or underscores)
+* No need to declare before use
+* Loosely typed 
+* Variable-named variables are possible: 
+> * * $$var = 42; 
+> * * echo $value;
+> * *    42
+* Strings in double quotes are evaluated for escaped characters, variables
+> * * <?php $var = "World"; ?>
+> * * echo "Hello $var";
+> * *        Hello World
+* Strings in single quotes are interpreted literally
+> * * echo 'Hello $var'
+> * *       Hello $var
+### Dangerous Operators
+> * Backticks
+> * * executes content on command line
+> * * * $listing = 'ls -la' (pretend those are backticks, markdown will make it a code block if I put actual backticks)
+
 ## PHP Function (general overview)
+PHP functions are named blocks of code that perform specific tasks. There are built in functions and user-defined functions (like Python). 
+> function sum($a, $b){
+>      return $a+$b; 
+> }
+
+> 
 ## PHP $_GET and $_POST
 ## Web Shell Definition
 ## Web Shell - Reasons attackers use
@@ -36,6 +88,7 @@ This is the study guide for my SEC-260 final, spring of 2025.
 **U** - Update
 **D** - Delete
      
+## SQL Statements General Syntax
 ### INSERT
 > Allows Data to be inserted into Database
 > Three basic components
@@ -84,9 +137,7 @@ This is the study guide for my SEC-260 final, spring of 2025.
 > One required part: table name (you can delete all data in table or just what you want)
 > Can use WHERE to filter
 > Syntax: DELETE FROM table WHERE column = value
-> * i.e: DELETE FROM Students WHERE StudentID = NULL
-
-## SQL Statements General Syntax
+> * i.e: DELETE FROM Students WHERE StudentID IS NULL;
 
 ## PHP and MySQL connection
 * PHP-MySQL extension needs to be installed
