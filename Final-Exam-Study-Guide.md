@@ -3,9 +3,86 @@ This is the study guide for my SEC-260 final, spring of 2025.
 
 ***
 ## Web Application Tiers
+Three-tier architecture for Web Applications.
+
+### Presentation Tier
+The presentation tier is the user interface and communication layer of the application. 
+* Displays information
+* Collects information for user
+* Can be run on a web browser, desktop application or GUI. 
+* Web Applications presentation is developed using HTML, CSS and Javascript. 
+
+### Application Tier
+AKA the logic tier or middle tier. This is the heart of the application, data that is collected in the presentation tier is processed, sometimes using other data from the data tier. This tier can also add, delete or modify data in the data tier. 
+* typically developed using Python, Java, Perl, PHP or Ruby and communicates with the data tier by using API calls. 
+
+### Data Tier
+AKA the database tier, data access tier or back-end. This is where the information processed by the application is stored and managed. 
+
 ## OWASP Top 10 Overview
+* OWASP = Open Web Application Security Project
+* OWASP top 10 is the most critical Web app security risks
+* Widely used in compliance and regulatory security standards
+
+### OWASP Top 10
+* A1 - Injection
+* A2 - Broken Authentication and Session Management
+* A3 - Cross-Site Scripting (XSS)
+* A4 - Insecure Direct Object Reference
+* A5 - Security Misconfiguration
+* A6 - Sensitive Data Exposure
+* A7 - Missing Function Level Access Control
+* A8 - Cross-Site Request Forgery
+* A9 - Using Known Vulnerable Components
+* A10 - Unvalidated Redirects and Forwards
 
 ## General Understanding of the 10 OWASP vulnerabilities
+### A1 - Injection
+Injection attacks occur when an attacker exploits code that hasn't been sanitized sufficiently. Examples include:
+* SQL Injection
+* XSS
+* OS Command Injection
+
+### A2 - Broken Authentication and Session Management
+Broken Authentication is usually caused by poorly implemented authentication and session management functions. Broken authentication attacks are used to take over accounts giving the attacker the same privileges at the attacked users. Examples of broken authentication are:
+* Compromised passwords
+* Compromised keys or session tokens
+* Compromised user account information
+* Other user information that can help verify the identity of the attacker
+Bad credentials, unprotected credentials, exposed session IDs and unencrypted connections make the user more at risk. 
+
+### A3 - Cross-Site Scripting (XSS)
+XSS attacks are a type of injection. Attackers inject malicious scripts into trusted websites. XSS attacks occur when an attacker uses a web application to send malicious code to a different user.
+
+### Reflective XSS
+Reflected Cross-Site scripting is when an application receives data in an HTTP request and uses that data for a response. For example:
+> www.website.com/welcome?name=Emma
+> Web application responds: Hello Emma!
+This is dangerous if there aren't protections in place such as sanitization of the input, attackers can put script in the URL or whatever search bar or input that the application is using to get that data and it will echo in the response and run.
+
+### Stored XSS
+Stored Cross-Site scripting happens when an application receives data, stores it on the server and reflects it back whenever any user accesses the affected webpage. For example, in the case of this level, a social media page without proper protections allows someone to post malicious script that gets executed anytime anyone visits that users page. 
+
+### A4 - Insecure Direct Object Reference (IDOR)
+Insecure Direct Object References happen when an application provides direct access to objects based on user-supplied input. As a result of this vulnerability attackers Cana access resources in the system directly. 
+
+### A5 - Security Misconfiguration
+Improper configuration of security settings, permissions, and controls that can lead to vulnerabilities and unauthorized access. 
+
+### A6 - Sensitive Data Exposure
+This is when information like Credit Cards, PII, Health Records, etc. are exposed. 
+
+### A7 - Missing Function Level Access Control
+Access Control makes sure that users can't act outside of their permissions. See POLP. Failures in this realm can lead to people being able to act at a higher level and access unauthorized information, and disclose, delete or edit that data. 
+
+### A8 - Cross-Site Request Forgery
+Cross-Site Request Forgery (CSRF) is an attack that forces an end user to execute unwanted actions on a web application in which they’re currently authenticated. With a little help of social engineering (such as sending a link via email or chat), an attacker may trick the users of a web application into executing actions of the attacker’s choosing. If the victim is a normal user, a successful CSRF attack can force the user to perform state changing requests like transferring funds, changing their email address, and so forth. If the victim is an administrative account, CSRF can compromise the entire web application.
+
+### A9 - Using Known Vulnerable Components
+Vulnerable Components are issues that are known issues. Keep things updated!
+
+### A10 - Unvalidated Redirects and Forwards
+Unvalidated redirects and forwards are possible when a web application accepts untrusted input that could cause the web application to redirect the request to a URL contained within untrusted input. By modifying untrusted URL input to a malicious site, an attacker may successfully launch a phishing scam and steal user credentials.
 
 ## JavaScript Overview
 * Javascript allows for interactivity in browsers
