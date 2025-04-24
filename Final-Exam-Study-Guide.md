@@ -33,7 +33,7 @@ PHP is a server-side scripting language.
 * Whitespace ignored
 * /* C-style comment */
 * // C++ style comment 
-* # Shell-style comment
+* "#" Shell-style comment
 
 ## PHP Variables
 * $var = 'value';
