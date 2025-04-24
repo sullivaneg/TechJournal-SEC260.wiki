@@ -4,10 +4,94 @@ This is the study guide for my SEC-260 final, spring of 2025.
 ***
 ## Web Application Tiers
 ## OWASP Top 10 Overview
+
 ## General Understanding of the 10 OWASP vulnerabilities
+
 ## JavaScript Overview
+* Javascript allows for interactivity in browsers
+* * Text, images, tables, frames
+* Initially a client-side scripting language
+* * Create Dynamic Web Content in the browser
+* Improves appearance - graphics and feedback
+* Site Navigation
+* Performs calculations
+* Validation of input
+### How does it work?
+* Embedded within HTML page
+* Executes on client (fast, no connection needed once loaded)
+* Programming statements combined with HTML tags
+* Interpreted (not compiled)
+
 ## JavaScript Statements
+```
+<html>
+<head><title>My Page</title></head>
+<body>
+<script language="JavaScript">
+
+document.write('This is my first Javascript Page');
+
+</script>
+</body>
+</html>
+```
+
+```
+<html>
+<head><title>My Page</title></head>
+<body>
+<script language="JavaScript">
+
+#HTML written inside Javascript
+document.write('<h1>This is my first Javascript Page</h1>';
+
+</script>
+</body>
+</html>
+```
+
+```
+<html>
+<head><title>My Page</title></head>
+<body>
+<p>
+<a href="myfile.html">My Page</a>
+<br />
+<a href="myfile.html" on Mouseover="window.alert('Hello');">
+My Page</A>
+</p>
+</body>
+</html>
+```
+
+```
+<script language="Javascript">
+window.prompt('Enter your name:','');
+</script>
+```
+
+```
+<form>
+<input type="button" Value="Press"
+  onClick = "window.alert('Hello');">
+</form>
+```
+
 ## JavaScript Alert and OnError
+### Alert Box
+Used if you want to make sure info comes through to the user
+* alert box pops up, the user will have to click "OK"
+* Syntax: ```window.alert('sometext');```
+* Also: ```alert('I am an alert box!);```
+
+### OnError
+Allows you to execute Javascript if an error occurs when loading an image.     
+```     
+<img src="image.gif" onerror="myFunction()">      
+```     
+```      
+<img src="NoFile.gif onerror=alert('VulnerabletoXSS')>      
+````
 
 ## PHP Overview
 PHP is a server-side scripting language.
@@ -64,8 +148,56 @@ PHP functions are named blocks of code that perform specific tasks. There are bu
 
 > 
 ## PHP $_GET and $_POST
+### PHP $_GET
+> Key-value pairs passed along the query string
+``` 
+http://example.com/index.php?id=42
+echo $_GET['id']; //42
+````
+* $_GET['parameter]' is the string sent in the GET request 
+### PHP $_POST 
+> Key-value pairs passed along via POST
+```
+<form method="post" action="index.php">
+      <input type="text" name="color" id="color" />
+      <input type="submit" />
+</form>
+<?php echo $_POST['color']; ?>
+```
+> $_REQUEST - All key-value pairs that were sent this request
+
 ## Web Shell Definition
+Web shells are malicious script used by an attacker to escalate privileges and maintain persistent access on a compromised web application.
+
+### To upload the shell
+Attackers use common vulnerabilities
+* SQL Injection
+* Remote file inclusion (RFI)
+* FTP
+* XSS with social engineering in order to upload the malicious script
+
 ## Web Shell - Reasons attackers use
+* Persistent Remote Access
+* * The Webshell allows repeated access without having to build listeners/conections
+* * Attackers can password-protect and patch vulnerabilities so others can't access
+* Privilege Escalation
+* * Can run commands as a web server user
+* * Can attempt local privilege excalation
+* Pivot and Launch
+* Botnet "zombie"
+
+## PHP and Webshells
+PHP is the most popular web programming language for web shells. 
+* PHP has functions:
+* * system() - accepts command as parameter, runs, and returns result
+```
+<?php
+system("ls -la");
+?>
+```
+* * exec() - accepts command as parameter, runs but doesn't return result
+* <?php system($_GET['cmd'];?> 
+* * Pretty effective web shell
 
 ## SQL Overview
 ### Basics
