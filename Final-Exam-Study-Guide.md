@@ -51,14 +51,14 @@ BIND PARAMETERS:
 and must be interpreted as a string
 
 EXECUTE:      
-To run the query use the execute function: $stmt->execute();
+> To run the query use the execute function: $stmt->execute();
 
 ### Results
-* By default, non-prepared statements return results as strings.
-* Results from prepared statements must be retrieved by binding output
+> * By default, non-prepared statements return results as strings.
+> * Results from prepared statements must be retrieved by binding output
 variables
-* * Output variables must be bound after statement execution.
-* * One variable must be bound for every column of the statements
+> * * Output variables must be bound after statement execution.
+> * * One variable must be bound for every column of the statements
 result set.
 
 <img width="715" alt="Screenshot 2025-04-23 at 11 22 15 PM" src="https://github.com/user-attachments/assets/0b2c4349-3015-440a-951a-e4c00931cdca" />
