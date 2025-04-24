@@ -115,3 +115,4 @@ component level, and select appropriate measures for resolution
 > [[MySQL Prepared Statements Lab]]    
 
 ## Module 14: Final Exam
+> [[Final Exam Study Guide]]
