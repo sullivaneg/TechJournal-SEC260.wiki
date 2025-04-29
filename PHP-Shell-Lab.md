@@ -15,3 +15,9 @@ Web shells are often used by attackers to get access to a web server and gain pe
 >     
 > 
 
+***
+
+# Challenge 1: 
+Build a simple PHP Shell that allows command execution through GET request
+
+
