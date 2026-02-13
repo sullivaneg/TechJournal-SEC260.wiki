@@ -21,7 +21,7 @@ Find a reflected XSS attack. What we want is a URL that when clicked on will exe
 > So, it passes <script> tags. 
 
 ### Step 2: Pass an alert script through
-> 1. ```https://google-gruyere.appspot.com/455654869077167569714335559284059847744/<script>alert('')</script>     
+> 1. ```https://google-gruyere.appspot.com/455654869077167569714335559284059847744/<script>alert('')</script> ```    
 >    
 > ![image](https://github.com/user-attachments/assets/6669143d-3c95-495e-b6e0-3affbb82ff29)    
 >    
